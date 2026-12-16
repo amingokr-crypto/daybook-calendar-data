@@ -1,4 +1,56 @@
 {
+  "channelRevision": 20261216142951,
+  "channels": {
+    "CN": {
+      "2025": "review",
+      "2026": "unchanged",
+      "2027": "unchanged",
+      "2028": "review"
+    },
+    "HK": {
+      "2025": "unchanged",
+      "2026": "unchanged",
+      "2027": "unchanged",
+      "2028": "not"
+    },
+    "JP": {
+      "2025": "not",
+      "2026": "unchanged",
+      "2027": "unchanged",
+      "2028": "not"
+    },
+    "KR": {
+      "2025": "review",
+      "2026": "review",
+      "2027": "unchanged",
+      "2028": "unreachable"
+    },
+    "SG": {
+      "2025": "unchanged",
+      "2026": "unchanged",
+      "2027": "unchanged",
+      "2028": "not"
+    },
+    "TH": {
+      "2025": "not",
+      "2026": "review",
+      "2027": "review",
+      "2028": "not"
+    },
+    "TW": {
+      "2025": "unchanged",
+      "2026": "unchanged",
+      "2027": "unchanged",
+      "2028": "not"
+    },
+    "US": {
+      "2025": "unchanged",
+      "2026": "unchanged",
+      "2027": "unchanged",
+      "2028": "unchanged",
+      "2029": "unchanged"
+    }
+  },
   "confirmed": 19,
   "date": "2026-12-16",
   "errors": {
