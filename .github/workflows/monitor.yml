@@ -25,13 +25,18 @@ jobs:
           repo="$GITHUB_REPOSITORY"
           git clone -q --depth 1 "https://github.com/$repo.git" data
           cd data
-          age=$(( $(date -u +%s) - $(date -ud "$(jq -er .date health.json)" +%s) ))
-          if ((age > 158400)); then
+          stamp=$(jq -er .lastSuccessfulCheckAt health.json)
+          age=$(( $(date -u +%s) - $(date -ud "$stamp" +%s) ))
+          if ((age >= 172800 && age < 259200)); then
             state=$(gh api "repos/$repo/actions/workflows/refresh.yml" --jq .state)
             if [ "$state" = disabled_inactivity ]; then gh workflow enable refresh.yml -R "$repo"; fi
-            if ((age <= 244800)); then gh workflow run refresh.yml --ref main -R "$repo"; fi
+            last=$(gh run list -R "$repo" -w refresh.yml --event workflow_dispatch -L 1 --json createdAt --jq '.[0].createdAt // empty')
+            if [[ -z "$last" ]] || (( $(date -ud "$last" +%s) < $(date -ud "$stamp" +%s) )); then
+              gh workflow run refresh.yml --ref main -R "$repo"
+            fi
           fi
-          ((age <= 244800))
+          if ((age >= 604800)); then echo "severity=7d" >> "$GITHUB_ENV"; fi
+          ((age >= -300 && age < 259200))
           tag="calendar-$(jq -r .revision health.json)"
           test "$(gh release view -R "$repo" --json tagName -q .tagName)" = "$tag"
           gh release download -R "$repo" "$tag" -p manifest.v1 -D "$RUNNER_TEMP"
@@ -60,3 +65,17 @@ jobs:
             gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --assignee "$GITHUB_REPOSITORY_OWNER" --body "請檢查排程、來源與發布狀態，已保留可用資料。 https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           fi
 
+
+          if [[ "${severity:-}" == 7d ]]; then
+            number=$(gh issue list -R "$GITHUB_REPOSITORY" -s open --json title,number --jq '.[]|select(.title=="Calendar health check needs attention")|.number'|head -1)
+            if [[ -n "$number" ]] && ! gh issue view "$number" -R "$GITHUB_REPOSITORY" --json comments --jq '.comments[].body' | grep -q '7 days'; then
+              gh issue comment "$number" -R "$GITHUB_REPOSITORY" --body "7 days without a successful source check. Please inspect the updater."
+            fi
+          fi
+      - name: Resolve the monitor incident after recovery
+        if: success()
+        run: |
+          number=$(gh issue list -R "$GITHUB_REPOSITORY" -s open --json title,number,author --jq '.[]|select(.title=="Calendar health check needs attention" and (.author.login=="app/github-actions" or .author.login=="github-actions[bot]"))|.number'|head -1)
+          if [[ -n "$number" ]]; then
+            gh issue close "$number" -R "$GITHUB_REPOSITORY" --comment "Recovery confirmed by download and signature verification."
+          fi
