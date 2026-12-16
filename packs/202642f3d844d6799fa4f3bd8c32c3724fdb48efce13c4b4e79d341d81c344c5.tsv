@@ -1,0 +1,25 @@
+DAY1	SG	2025	listed
+S	SG7	https://www.mom.gov.sg/employment-practices/public-holidays
+N	deep	屠妖節	屠妖节	Deepavali	ディーパバリ	디파발리	เทศกาลดีปาวลี
+N	good	耶穌受難節	耶稣受难节	Good Friday	聖金曜日	성금요일	วันศุกร์ประเสริฐ
+N	haji	哈芝節	哈芝节	Hari Raya Haji	犠牲祭	희생제	วันอีดิ้ลอัฎฮา
+N	labor	勞動節	劳动节	Labor Day	労働者の日	노동절	วันแรงงาน
+N	national	國慶日	国庆日	National Day	国慶日	국경일	วันชาติ
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	poll	投票日	投票日	Polling Day	投票日	투표일	วันลงคะแนนเสียง
+N	puasa	開齋節	开斋节	Hari Raya Puasa	断食明け大祭	이드 알피트르	วันอีดิ้ลฟิตรี
+N	spring	春節	春节	Lunar New Year	春節	춘절	ตรุษจีน
+N	vesak	衛塞節	卫塞节	Vesak Day	ウェーサーカ祭	베삭절	วันวิสาขบูชา
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2025-01-01	off	ny	-	SG7
+D	2025-01-29	off	spring	-	SG7
+D	2025-01-30	off	spring	-	SG7
+D	2025-03-31	off	puasa	-	SG7
+D	2025-04-18	off	good	-	SG7
+D	2025-05-01	off	labor	-	SG7
+D	2025-05-03	off	poll	-	SG7
+D	2025-05-12	off	vesak	-	SG7
+D	2025-06-07	off	haji	-	SG7
+D	2025-08-09	off	national	-	SG7
+D	2025-10-20	off	deep	-	SG7
+D	2025-12-25	off	xmas	-	SG7
