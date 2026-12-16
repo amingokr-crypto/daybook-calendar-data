@@ -42,6 +42,11 @@ jobs:
           openssl base64 -d -A -in sync.pub -out "$RUNNER_TEMP/key.der"
           head -1 manifest.v1 | base64 -d > "$RUNNER_TEMP/sig"
           tail -n +2 manifest.v1 | openssl dgst -sha256 -verify "$RUNNER_TEMP/key.der" -keyform DER -signature "$RUNNER_TEMP/sig"
+          curl -fsS --max-time 30 --retry 2 "$root/channel.v2" -o "$RUNNER_TEMP/channel"
+          cmp "$RUNNER_TEMP/channel" channel.v2
+          head -1 channel.v2 | base64 -d > "$RUNNER_TEMP/sig"
+          tail -n +2 channel.v2 | openssl dgst -sha256 -verify "$RUNNER_TEMP/key.der" -keyform DER -signature "$RUNNER_TEMP/sig"
+          test "$(sed -n '2p' channel.v2 | cut -f3)" = "$(sha256sum manifest.v1 | cut -c1-64)"
           h=$(awk -F '\t' '$1=="US" {s=$3} END {print s}' manifest.v1)
           [[ "$h" =~ ^[0-9a-f]{64}$ ]]
           curl -fsS --max-time 30 --retry 2 "$root/packs/$h.tsv" -o "$RUNNER_TEMP/sample"
