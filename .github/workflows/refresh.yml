@@ -1,7 +1,7 @@
 name: Calendar refresh
 on:
   schedule:
-    - cron: '5,25,45 22 * * *'
+    - cron: '39 14 * * *'
   workflow_dispatch:
 permissions:
   contents: write
