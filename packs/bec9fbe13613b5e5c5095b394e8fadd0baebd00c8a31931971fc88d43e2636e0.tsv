@@ -1,0 +1,45 @@
+DAY1	HK	2025	listed
+S	HKC	https://www.1823.gov.hk/common/ical/tc.ics
+S	HKE	https://www.1823.gov.hk/common/ical/en.ics
+S	HKO2025	https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2025e.txt
+N	after	中秋節翌日	中秋节翌日	Day after Mid-Autumn Festival	中秋節の翌日	중추절 다음 날	วันหลังเทศกาลไหว้พระจันทร์
+N	boxing	聖誕節後假日	圣诞节后假日	Boxing Day	ボクシングデー	박싱 데이	วันบ็อกซิงเดย์
+N	buddha	佛誕	佛诞	Buddha’s Birthday	仏誕節	부처님오신날	วันประสูติพระพุทธเจ้า
+N	double	重陽節	重阳节	Chung Yeung Festival	重陽節	중양절	เทศกาลฉงหยาง
+N	dragon	端午節	端午节	Dragon Boat Festival	端午節	단오절	เทศกาลไหว้บ๊ะจ่าง
+N	ghost	中元節	中元节	Ghost Festival	中元節	중원절	สารทจีน
+N	good	耶穌受難節	耶稣受难节	Good Friday	聖金曜日	성금요일	วันศุกร์ประเสริฐ
+N	l1	農曆年初一	农历年初一	Lunar New Year · 1	旧正月初日	음력 설 첫날	ตรุษจีน วันที่ 1
+N	l2	農曆年初二	农历年初二	Lunar New Year · 2	旧正月2日	음력 설 이튿날	ตรุษจีน วันที่ 2
+N	l3	農曆年初三	农历年初三	Lunar New Year · 3	旧正月3日	음력 설 사흗날	ตรุษจีน วันที่ 3
+N	labor	勞動節	劳动节	Labor Day	労働者の日	노동절	วันแรงงาน
+N	lantern	元宵節	元宵节	Lantern Festival	元宵節	정월 대보름	เทศกาลโคมไฟ
+N	love	七夕	七夕	Qixi Festival	七夕	칠석	เทศกาลชีซี
+N	mon	復活節星期一	复活节星期一	Easter Monday	復活祭翌日	부활절 월요일	วันจันทร์อีสเตอร์
+N	national	國慶日	国庆日	National Day	国慶日	국경일	วันชาติ
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	qing	清明節	清明节	Qingming Festival	清明節	청명절	เช็งเม้ง
+N	sar	香港特別行政區成立紀念日	香港特别行政区成立纪念日	HKSAR Establishment Day	香港特別行政区成立記念日	홍콩 특별행정구 수립 기념일	วันสถาปนาเขตบริหารพิเศษฮ่องกง
+N	sat	耶穌受難節翌日	耶稣受难节翌日	Day after Good Friday	聖土曜日	성토요일	วันเสาร์ศักดิ์สิทธิ์
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2025-01-01	off	ny	-	HKC+HKE
+D	2025-01-29	off	l1	-	HKC+HKE
+D	2025-01-30	off	l2	-	HKC+HKE
+D	2025-01-31	off	l3	-	HKC+HKE
+D	2025-02-12	trad	lantern	-	HKO2025
+D	2025-04-04	off	qing	-	HKC+HKE
+D	2025-04-18	off	good	-	HKC+HKE
+D	2025-04-19	off	sat	-	HKC+HKE
+D	2025-04-21	off	mon	-	HKC+HKE
+D	2025-05-01	off	labor	-	HKC+HKE
+D	2025-05-05	off	buddha	-	HKC+HKE
+D	2025-05-31	off	dragon	-	HKC+HKE
+D	2025-07-01	off	sar	-	HKC+HKE
+D	2025-08-29	trad	love	-	HKO2025
+D	2025-09-06	trad	ghost	-	HKO2025
+D	2025-10-01	off	national	-	HKC+HKE
+D	2025-10-07	off	after	-	HKC+HKE
+D	2025-10-29	off	double	-	HKC+HKE
+D	2025-10-29	trad	double	-	HKO2025
+D	2025-12-25	off	xmas	-	HKC+HKE
+D	2025-12-26	off	boxing	-	HKC+HKE

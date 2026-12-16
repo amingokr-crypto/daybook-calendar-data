@@ -1,0 +1,23 @@
+DAY1	TH	2027	partial
+S	THD	https://datacenter.dmh.go.th/DTC/HolidayShow.aspx
+N	chakri	卻克里王朝紀念日	却克里王朝纪念日	Chakri Day	チャクリー王朝記念日	짜끄리 왕조 기념일	วันจักรี
+N	king	國王誕辰	国王诞辰	King’s Birthday	国王誕生日	국왕 탄신일	วันเฉลิมพระชนมพรรษาพระมหากษัตริย์
+N	lent	入夏節	入夏节	Buddhist Lent begins	入安居	입안거	วันเข้าพรรษา
+N	makha	萬佛節	万佛节	Makha Bucha	万仏節	만불절	วันมาฆบูชา
+N	mother	母親節	母亲节	Mother’s Day	母の日	어머니의 날	วันแม่แห่งชาติ
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	queen	王后誕辰	王后诞辰	Queen’s Birthday	王妃誕生日	왕비 탄신일	วันเฉลิมพระชนมพรรษาพระราชินี
+N	song	宋干節	宋干节	Songkran	ソンクラーン	송끄란	วันสงกรานต์
+N	vesak	衛塞節	卫塞节	Vesak Day	ウェーサーカ祭	베삭절	วันวิสาขบูชา
+D	2027-01-01	off	ny	-	THD
+D	2027-02-21	off	makha	-	THD
+D	2027-02-22	sub	makha	2027-02-21	THD
+D	2027-04-06	off	chakri	-	THD
+D	2027-04-13	off	song	-	THD
+D	2027-04-14	off	song	-	THD
+D	2027-04-15	off	song	-	THD
+D	2027-05-20	off	vesak	-	THD
+D	2027-06-03	off	queen	-	THD
+D	2027-07-19	off	lent	-	THD
+D	2027-07-28	off	king	-	THD
+D	2027-08-12	off	mother	-	THD

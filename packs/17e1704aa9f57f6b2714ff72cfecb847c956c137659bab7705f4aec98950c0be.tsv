@@ -1,0 +1,22 @@
+DAY1	SK	2027	listed
+S	CA_SK	https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays
+N	can	加拿大日	加拿大日	Canada Day	カナダの日	캐나다의 날	วันชาติแคนาดา
+N	family	家庭日	家庭日	Family Day	家族の日	가족의 날	วันครอบครัว
+N	good	耶穌受難節	耶稣受难节	Good Friday	聖金曜日	성금요일	วันศุกร์ประเสริฐ
+N	labor	勞動節	劳动节	Labor Day	労働者の日	노동절	วันแรงงาน
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	rem	國殤紀念日	国殇纪念日	Remembrance Day	戦没者追悼日	전몰자 추모일	วันรำลึกผู้เสียชีวิตในสงคราม
+N	sk	薩斯喀徹溫日	萨斯喀彻温日	Saskatchewan Day	サスカチュワンの日	서스캐처원의 날	วันซัสแคตเชวัน
+N	thank	感恩節	感恩节	Thanksgiving	感謝祭	추수감사절	วันขอบคุณพระเจ้า
+N	vic	維多利亞日	维多利亚日	Victoria Day	ビクトリアの日	빅토리아 데이	วันวิกตอเรีย
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2027-01-01	off	ny	-	CA_SK
+D	2027-02-15	off	family	-	CA_SK
+D	2027-03-26	off	good	-	CA_SK
+D	2027-05-24	off	vic	-	CA_SK
+D	2027-07-01	off	can	-	CA_SK
+D	2027-08-02	off	sk	-	CA_SK
+D	2027-09-06	off	labor	-	CA_SK
+D	2027-10-11	off	thank	-	CA_SK
+D	2027-11-11	off	rem	-	CA_SK
+D	2027-12-25	off	xmas	-	CA_SK

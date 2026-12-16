@@ -1,0 +1,35 @@
+DAY1	JP	2027	listed
+S	JP	https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+N	adult	成人之日	成人之日	Coming of Age Day	成人の日	성인의 날	วันบรรลุนิติภาวะ
+N	aged	敬老之日	敬老之日	Respect for the Aged Day	敬老の日	경로의 날	วันเคารพผู้สูงอายุ
+N	children	兒童節	儿童节	Children’s Day	こどもの日	어린이날	วันเด็ก
+N	culture	文化之日	文化之日	Culture Day	文化の日	문화의 날	วันวัฒนธรรม
+N	emperor	天皇誕生日	天皇诞生日	Emperor’s Birthday	天皇誕生日	천황 탄생일	วันพระราชสมภพจักรพรรดิ
+N	found	建國紀念之日	建国纪念之日	National Foundation Day	建国記念の日	건국기념일	วันสถาปนาชาติ
+N	green	綠之日	绿之日	Greenery Day	みどりの日	녹색의 날	วันสีเขียว
+N	jconst	憲法紀念日	宪法纪念日	Constitution Memorial Day	憲法記念日	헌법기념일	วันรัฐธรรมนูญ
+N	mount	山之日	山之日	Mountain Day	山の日	산의 날	วันภูเขา
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	sea	海之日	海之日	Marine Day	海の日	바다의 날	วันทะเล
+N	showa	昭和之日	昭和之日	Shōwa Day	昭和の日	쇼와의 날	วันโชวะ
+N	sports	體育之日	体育之日	Sports Day	スポーツの日	스포츠의 날	วันกีฬา
+N	t17	秋分	秋分	Autumn equinox	秋分の日	추분	ศารทวิษุวัต
+N	t5	春分	春分	Spring equinox	春分の日	춘분	วสันตวิษุวัต
+N	thanks	勤勞感謝之日	勤劳感谢之日	Labor Thanksgiving Day	勤労感謝の日	근로 감사의 날	วันขอบคุณแรงงาน
+D	2027-01-01	off	ny	-	JP
+D	2027-01-11	off	adult	-	JP
+D	2027-02-11	off	found	-	JP
+D	2027-02-23	off	emperor	-	JP
+D	2027-03-21	off	t5	-	JP
+D	2027-03-22	sub	t5	2027-03-21	JP
+D	2027-04-29	off	showa	-	JP
+D	2027-05-03	off	jconst	-	JP
+D	2027-05-04	off	green	-	JP
+D	2027-05-05	off	children	-	JP
+D	2027-07-19	off	sea	-	JP
+D	2027-08-11	off	mount	-	JP
+D	2027-09-20	off	aged	-	JP
+D	2027-09-23	off	t17	-	JP
+D	2027-10-11	off	sports	-	JP
+D	2027-11-03	off	culture	-	JP
+D	2027-11-23	off	thanks	-	JP

@@ -1,0 +1,42 @@
+DAY1	KR	2026	listed
+S	KR6	https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=202
+S	KRLAW	https://www.law.go.kr/lsInfoP.do?chrClsCd=010102&lsiSeq=285779&viewCls=lsRvsDocInfoR
+S	MOIS	https://www.mois.go.kr/frt/sub/a06/b08/nationalHoliday_4/screen.do
+N	arbor	植樹日	植树日	Arbor Day	植樹の日	식목일	วันปลูกต้นไม้
+N	buddha	佛誕	佛诞	Buddha’s Birthday	仏誕節	부처님오신날	วันประสูติพระพุทธเจ้า
+N	children	兒童節	儿童节	Children’s Day	こどもの日	어린이날	วันเด็ก
+N	chu	秋夕	秋夕	Chuseok	秋夕	추석	วันชูซอก
+N	gae	開天節	开天节	National Foundation Day	開天節	개천절	วันสถาปนาชาติ
+N	hangul	韓文日	韩文日	Hangul Day	ハングルの日	한글날	วันฮันกึล
+N	honor	顯忠日	显忠日	Memorial Day	顕忠日	현충일	วันรำลึกวีรชน
+N	kconst	制憲節	制宪节	Constitution Day	制憲節	제헌절	วันรัฐธรรมนูญ
+N	labor	勞動節	劳动节	Labor Day	労働者の日	노동절	วันแรงงาน
+N	lib	光復節	光复节	Liberation Day	光復節	광복절	วันปลดปล่อย
+N	march	三一節	三一节	Independence Movement Day	三一節	삼일절	วันขบวนการเอกราช
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	seol	韓國春節	韩国春节	Seollal	ソルラル	설날	วันซอลลัล
+N	vote	地方選舉日	地方选举日	Local election day	地方選挙日	지방선거일	วันเลือกตั้งท้องถิ่น
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2026-01-01	off	ny	-	KR6+KRLAW
+D	2026-02-16	off	seol	-	KR6+KRLAW
+D	2026-02-17	off	seol	-	KR6+KRLAW
+D	2026-02-18	off	seol	-	KR6+KRLAW
+D	2026-03-01	off	march	-	KR6+KRLAW
+D	2026-03-02	sub	march	2026-03-01	KR6+KRLAW
+D	2026-04-05	memo	arbor	-	MOIS
+D	2026-05-01	off	labor	-	KR6+KRLAW
+D	2026-05-05	off	children	-	KR6+KRLAW
+D	2026-05-24	off	buddha	-	KR6+KRLAW
+D	2026-05-25	sub	buddha	2026-05-24	KR6+KRLAW
+D	2026-06-03	off	vote	-	KR6+KRLAW
+D	2026-06-06	off	honor	-	KR6+KRLAW
+D	2026-07-17	off	kconst	-	KR6+KRLAW
+D	2026-08-15	off	lib	-	KR6+KRLAW
+D	2026-08-17	sub	lib	2026-08-15	KR6+KRLAW
+D	2026-09-24	off	chu	-	KR6+KRLAW
+D	2026-09-25	off	chu	-	KR6+KRLAW
+D	2026-09-26	off	chu	-	KR6+KRLAW
+D	2026-10-03	off	gae	-	KR6+KRLAW
+D	2026-10-05	sub	gae	2026-10-03	KR6+KRLAW
+D	2026-10-09	off	hangul	-	KR6+KRLAW
+D	2026-12-25	off	xmas	-	KR6+KRLAW

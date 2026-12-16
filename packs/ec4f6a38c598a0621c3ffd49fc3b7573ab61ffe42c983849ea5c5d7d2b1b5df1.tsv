@@ -1,0 +1,28 @@
+DAY1	US	2027	listed
+S	US	https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+N	col	哥倫布日	哥伦布日	Columbus Day	コロンブスの日	콜럼버스의 날	วันโคลัมบัส
+N	ind	獨立紀念日	独立纪念日	Independence Day	独立記念日	독립기념일	วันประกาศอิสรภาพ
+N	june	六月節	六月节	Juneteenth	奴隷解放記念日	노예 해방 기념일	วันเลิกทาส
+N	labor	勞動節	劳动节	Labor Day	労働者の日	노동절	วันแรงงาน
+N	mem	陣亡將士紀念日	阵亡将士纪念日	Memorial Day	戦没者追悼記念日	전몰장병 추모일	วันรำลึกผู้เสียสละ
+N	mlk	金恩博士紀念日	金恩博士纪念日	Martin Luther King Jr. Day	キング牧師記念日	마틴 루서 킹 기념일	วันมาร์ติน ลูเธอร์ คิง
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	thank	感恩節	感恩节	Thanksgiving	感謝祭	추수감사절	วันขอบคุณพระเจ้า
+N	vet	退伍軍人節	退伍军人节	Veterans Day	退役軍人の日	재향군인의 날	วันทหารผ่านศึก
+N	wash	華盛頓誕辰	华盛顿诞辰	Washington’s Birthday	ワシントン誕生日	워싱턴 탄생일	วันเกิดวอชิงตัน
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2027-01-01	off	ny	-	US
+D	2027-01-18	off	mlk	-	US
+D	2027-02-15	off	wash	-	US
+D	2027-05-31	off	mem	-	US
+D	2027-06-18	sub	june	2027-06-19	US
+D	2027-06-19	info	june	-	US
+D	2027-07-04	info	ind	-	US
+D	2027-07-05	sub	ind	2027-07-04	US
+D	2027-09-06	off	labor	-	US
+D	2027-10-11	off	col	-	US
+D	2027-11-11	off	vet	-	US
+D	2027-11-25	off	thank	-	US
+D	2027-12-24	sub	xmas	2027-12-25	US
+D	2027-12-25	info	xmas	-	US
+D	2027-12-31	sub	ny	2028-01-01	US

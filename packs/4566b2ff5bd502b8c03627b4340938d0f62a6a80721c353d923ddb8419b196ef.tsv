@@ -1,0 +1,20 @@
+DAY1	AB	2026	listed
+S	AB	https://www.alberta.ca/alberta-general-holidays
+N	can	加拿大日	加拿大日	Canada Day	カナダの日	캐나다의 날	วันชาติแคนาดา
+N	family	家庭日	家庭日	Family Day	家族の日	가족의 날	วันครอบครัว
+N	good	耶穌受難節	耶稣受难节	Good Friday	聖金曜日	성금요일	วันศุกร์ประเสริฐ
+N	labor	勞動節	劳动节	Labor Day	労働者の日	노동절	วันแรงงาน
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	rem	國殤紀念日	国殇纪念日	Remembrance Day	戦没者追悼日	전몰자 추모일	วันรำลึกผู้เสียชีวิตในสงคราม
+N	thank	感恩節	感恩节	Thanksgiving	感謝祭	추수감사절	วันขอบคุณพระเจ้า
+N	vic	維多利亞日	维多利亚日	Victoria Day	ビクトリアの日	빅토리아 데이	วันวิกตอเรีย
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2026-01-01	off	ny	-	AB
+D	2026-02-16	off	family	-	AB
+D	2026-04-03	off	good	-	AB
+D	2026-05-18	off	vic	-	AB
+D	2026-07-01	off	can	-	AB
+D	2026-09-07	off	labor	-	AB
+D	2026-10-12	off	thank	-	AB
+D	2026-11-11	off	rem	-	AB
+D	2026-12-25	off	xmas	-	AB

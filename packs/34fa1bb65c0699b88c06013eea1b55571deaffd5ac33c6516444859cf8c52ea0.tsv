@@ -1,0 +1,18 @@
+DAY1	EW	2027	listed
+S	GB	https://www.gov.uk/bank-holidays.json
+N	boxing	聖誕節後假日	圣诞节后假日	Boxing Day	ボクシングデー	박싱 데이	วันบ็อกซิงเดย์
+N	good	耶穌受難節	耶稣受难节	Good Friday	聖金曜日	성금요일	วันศุกร์ประเสริฐ
+N	may	五月初銀行假日	五月初银行假日	Early May bank holiday	五月初旬の休日	5월 초 공휴일	วันหยุดต้นเดือนพฤษภาคม
+N	mon	復活節星期一	复活节星期一	Easter Monday	復活祭翌日	부활절 월요일	วันจันทร์อีสเตอร์
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	spr	春季銀行假日	春季银行假日	Spring bank holiday	春の休日	봄 공휴일	วันหยุดฤดูใบไม้ผลิ
+N	sum	夏季銀行假日	夏季银行假日	Summer bank holiday	夏の休日	여름 공휴일	วันหยุดฤดูร้อน
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2027-01-01	off	ny	-	GB
+D	2027-03-26	off	good	-	GB
+D	2027-03-29	off	mon	-	GB
+D	2027-05-03	off	may	-	GB
+D	2027-05-31	off	spr	-	GB
+D	2027-08-30	off	sum	-	GB
+D	2027-12-27	sub	xmas	2027-12-25	GB
+D	2027-12-28	sub	boxing	2027-12-26	GB
