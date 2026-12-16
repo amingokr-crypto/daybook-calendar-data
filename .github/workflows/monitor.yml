@@ -27,7 +27,7 @@ jobs:
           cd data
           age=$(( $(date -u +%s) - $(date -ud "$(jq -er .date health.json)" +%s) ))
           if ((age > 158400)); then
-            state=$(gh workflow view refresh.yml -R "$repo" --json state -q .state)
+            state=$(gh api "repos/$repo/actions/workflows/refresh.yml" --jq .state)
             if [ "$state" = disabled_inactivity ]; then gh workflow enable refresh.yml -R "$repo"; fi
             if ((age <= 244800)); then gh workflow run refresh.yml --ref main -R "$repo"; fi
           fi

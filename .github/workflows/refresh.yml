@@ -27,7 +27,7 @@ jobs:
           echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/hosts"
           export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/ro -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/hosts"
           git clone -q --depth 1 git@github.com:amingokr-crypto/daybook-calendar-sync.git "$RUNNER_TEMP/collector"
-          test "$(git -C "$RUNNER_TEMP/collector" rev-parse HEAD)" = '447d87400fdcf085ac0bad9b9cc9a165a9beb2b9'
+          test "$(git -C "$RUNNER_TEMP/collector" rev-parse HEAD)" = '44376392d931701f08d029fd9f07237dc5bd5190'
       - name: Verify runtime and run isolated checks
         shell: bash
         run: |
