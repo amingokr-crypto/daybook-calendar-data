@@ -1,7 +1,7 @@
 name: Calendar refresh
 on:
   schedule:
-    - cron: '39 14 * * *'
+    - cron: '5,25,45 22 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,8 +26,13 @@ jobs:
           trap 'rm -f "$RUNNER_TEMP/ro"' EXIT
           echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/hosts"
           export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/ro -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/hosts"
-          git clone -q --depth 1 git@github.com:amingokr-crypto/daybook-calendar-sync.git "$RUNNER_TEMP/collector"
-          test "$(git -C "$RUNNER_TEMP/collector" rev-parse HEAD)" = '87bd2e02d47d6ba7abfe46bc954524c438f34357'
+          pin='87bd2e02d47d6ba7abfe46bc954524c438f34357'
+          dst="$RUNNER_TEMP/collector"
+          git init -q "$dst"
+          git -C "$dst" fetch -q --no-tags --depth=1 git@github.com:amingokr-crypto/daybook-calendar-sync.git "$pin"
+          git -C "$dst" checkout -q --detach FETCH_HEAD
+          test "$(git -C "$dst" rev-parse HEAD)" = "$pin"
+          echo "Verified collector $pin" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Verify runtime and run isolated checks
         shell: bash
         run: |
