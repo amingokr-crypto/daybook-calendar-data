@@ -1,0 +1,57 @@
+name: Calendar publication monitor
+on:
+  schedule:
+    - cron: '43 3 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+  issues: write
+concurrency:
+  group: calendar-monitor
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'amingokr-crypto/daybook-calendar-data' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Verify freshness, publication and an independent consumer download
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
+          git clone -q --depth 1 "https://github.com/$repo.git" data
+          cd data
+          age=$(( $(date -u +%s) - $(date -ud "$(jq -er .date health.json)" +%s) ))
+          if ((age > 158400)); then
+            state=$(gh workflow view refresh.yml -R "$repo" --json state -q .state)
+            if [ "$state" = disabled_inactivity ]; then gh workflow enable refresh.yml -R "$repo"; fi
+            if ((age <= 244800)); then gh workflow run refresh.yml --ref main -R "$repo"; fi
+          fi
+          ((age <= 244800))
+          tag="calendar-$(jq -r .revision health.json)"
+          test "$(gh release view -R "$repo" --json tagName -q .tagName)" = "$tag"
+          gh release download -R "$repo" "$tag" -p manifest.v1 -D "$RUNNER_TEMP"
+          cmp "$RUNNER_TEMP/manifest.v1" manifest.v1
+          root="https://raw.githubusercontent.com/$repo/main"
+          curl --fail --retry 2 --max-time 25 -sS "$root/manifest.v1" -o "$RUNNER_TEMP/index"
+          cmp "$RUNNER_TEMP/index" manifest.v1
+          openssl base64 -d -A -in sync.pub -out "$RUNNER_TEMP/key.der"
+          head -1 manifest.v1 | base64 -d > "$RUNNER_TEMP/sig"
+          tail -n +2 manifest.v1 | openssl dgst -sha256 -verify "$RUNNER_TEMP/key.der" -keyform DER -signature "$RUNNER_TEMP/sig"
+          h=$(awk -F '\t' '$1=="US" {s=$3} END {print s}' manifest.v1)
+          [[ "$h" =~ ^[0-9a-f]{64}$ ]]
+          curl -fsS --max-time 30 --retry 2 "$root/packs/$h.tsv" -o "$RUNNER_TEMP/sample"
+          echo "$h  $RUNNER_TEMP/sample" | sha256sum -c -
+          jq -e '.confirmed>0 and (.persistent|length==0)' health.json >/dev/null
+      - name: Report an unresolved interruption
+        if: failure()
+        run: |
+          title='Calendar health check needs attention'
+          if ! gh issue list -R "$GITHUB_REPOSITORY" -s open --json title --jq '.[].title' | grep -Fxq "$title"; then
+            gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --assignee "$GITHUB_REPOSITORY_OWNER" --body "請檢查排程、來源與發布狀態，已保留可用資料。 https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi
+
