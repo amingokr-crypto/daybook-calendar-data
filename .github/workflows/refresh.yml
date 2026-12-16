@@ -28,12 +28,13 @@ jobs:
           trap 'rm -f "$RUNNER_TEMP/ro"' EXIT
           echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/hosts"
           export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/ro -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/hosts"
-          pin='788caefda1080fdc5895892759fd3b35ad284237'
+          pin='855c05e41149fb8c4f6a7250d7d8670a3c8f1a8c'
           dst="$RUNNER_TEMP/collector"
           git init -q "$dst"
           git -C "$dst" fetch -q --no-tags --depth=1 git@github.com:amingokr-crypto/daybook-calendar-sync.git "$pin"
           git -C "$dst" checkout -q --detach FETCH_HEAD
           test "$(git -C "$dst" rev-parse HEAD)" = "$pin"
+          echo "COLLECTOR_COMMIT=$pin" >> "$GITHUB_ENV"
           echo "Verified collector $pin" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Verify runtime and run isolated checks
         shell: bash
