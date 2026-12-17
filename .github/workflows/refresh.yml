@@ -26,7 +26,7 @@ jobs:
           trap 'rm -f "$RUNNER_TEMP/ro"' EXIT
           echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/hosts"
           export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/ro -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/hosts"
-          pin='e2cdf9ce831ff252fb6ae5d44c28878f6e846932'
+          pin='46f408da122c281913569194a25c72f1fbe3fd24'
           dst="$RUNNER_TEMP/collector"
           git init -q "$dst"
           git -C "$dst" fetch -q --no-tags --depth=1 git@github.com:amingokr-crypto/daybook-calendar-sync.git "$pin"
