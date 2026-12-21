@@ -81,6 +81,7 @@ jobs:
           gh release download "calendar-$REV" --repo "$GITHUB_REPOSITORY" -p manifest.v1 -D "$RUNNER_TEMP"
           cmp manifest.v1 "$RUNNER_TEMP/manifest.v1"
       - name: Verify cold public reader
+        id: cold
         shell: bash
         run: |
           set -euo pipefail
@@ -102,11 +103,76 @@ jobs:
           cd "$RUNNER_TEMP/collector"
           export PYTHONPATH="$RUNNER_TEMP/lib"
           /usr/bin/python3 consumer270.py ping "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/ping-status" 2>&1
+      - name: Publish signed static mirror files on an isolated branch
+        id: staged
+        if: always() && !cancelled() && steps.cold.outcome == 'success'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/calendar-site"
+          cd "$RUNNER_TEMP/collector"
+          PYTHONPATH="$RUNNER_TEMP/lib" /usr/bin/python3 consumer270.py stage "$GITHUB_WORKSPACE/data" "$root"
+          cd "$root"
+          test -f calendar/channel.v3
+          test -z "$(find . -type l -print -quit)"
+          test -z "$(find . -type f | LC_ALL=C grep -Ev '^\./calendar/(channel\.v3|v3/[0-9a-f]{64}\.tsv)$' || true)"
+          git init -q -b calendar-site
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git config user.name 'Daybook Calendar'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config core.autocrlf false
+          remote=$(git ls-remote --heads origin refs/heads/calendar-site)
+          if [[ -n "$remote" ]]; then
+            git fetch -q --no-tags --depth=1 origin refs/heads/calendar-site
+            git update-ref refs/heads/calendar-site "$(git rev-parse FETCH_HEAD)"
+            git read-tree HEAD
+          fi
+          git add -A -- calendar/
+          test -z "$(git ls-files | LC_ALL=C grep -Ev '^calendar/(channel\.v3|v3/[0-9a-f]{64}\.tsv)$' || true)"
+          if git diff --cached --quiet; then echo 'No mirror content change'; exit 0; fi
+          git commit -qm "Publish verified calendar snapshot"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:refs/heads/calendar-site
       - name: Check mirror separately when enabled
-        if: always() && vars.VERIFIED_MIRROR_ROOT != '' && steps.pack.outcome == 'success'
+        id: mirror
+        if: always() && !cancelled() && vars.VERIFIED_MIRROR_ROOT != '' && steps.cold.outcome == 'success'
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/collector"
           export PYTHONPATH="$RUNNER_TEMP/lib"
-          /usr/bin/python3 consumer270.py mirror "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/mirror-status" 2>&1
+          for delay in 0 20 45 75; do
+            sleep "$delay"
+            if /usr/bin/python3 consumer270.py mirror "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/mirror-status" 2>&1; then exit 0; fi
+          done
+          exit 1
+      - name: Send separate regional and mirror signals if configured
+        if: always() && !cancelled() && github.event_name == 'schedule' && github.run_attempt == '1' && steps.cold.outcome == 'success' && vars.DAYBOOK_EXTERNAL_ENABLED == '1'
+        shell: bash
+        env:
+          REGION: ${{ secrets.DAYBOOK_AREA_PING }}
+          BACKUP: ${{ secrets.DAYBOOK_MIRROR_PING }}
+          PRODUCTION: ${{ secrets.DAYBOOK_HEALTH_PING }}
+          BACKUP_STATUS: ${{ steps.mirror.outcome }}
+          STAGE_STATUS: ${{ steps.staged.outcome }}
+        run: |
+          set -euo pipefail
+          live="$GITHUB_WORKSPACE/data/health.json"
+          jq -e --arg id "$GITHUB_RUN_ID" '.runId==$id and .event=="schedule" and .attempt=="1" and .confirmed>0' "$live" >/dev/null
+          signal() {
+            local url=$1 state=$2
+            [[ -n "$url" ]] || return 0
+            [[ "$url" =~ ^https://hc-ping\.com/[0-9a-fA-F-]{36}$ && "$url" != "$PRODUCTION" && "$REGION" != "$BACKUP" ]] || return 1
+            [[ "$state" == success ]] || url="$url/fail"
+            [[ "$(curl --silent --fail --proto '=https' --max-time 15 --retry 2 --max-redirs 0 "$url")" == OK ]]
+          }
+          regions=failure
+          if jq -e '(.persistent|length)==0 and (.scheduledAlerts|length)==0' "$live" >/dev/null; then regions=success; fi
+          result=0
+          signal "$REGION" "$regions" || result=1
+          if [[ "$BACKUP_STATUS" != skipped ]]; then
+            if [[ "$STAGE_STATUS" != success ]]; then BACKUP_STATUS=failure; fi
+            signal "$BACKUP" "$BACKUP_STATUS" || result=1
+          fi
+          exit "$result"
