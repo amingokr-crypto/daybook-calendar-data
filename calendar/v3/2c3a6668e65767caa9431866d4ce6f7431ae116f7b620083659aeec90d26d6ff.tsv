@@ -1,0 +1,45 @@
+DAY3	TW	2025	gov
+S	HKO2025	https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2025e.txt
+S	TW	https://data.gov.tw/dataset/14718
+N	children	兒童節
+N	constitution	行憲紀念日
+N	double	重陽節
+N	dragon	端午節
+N	eve	農曆除夕
+N	eve2	小年夜
+N	ghost	中元節
+N	lantern	元宵節
+N	love	七夕
+N	moon	中秋節
+N	national	國慶日
+N	peace	和平紀念日
+N	qing	清明節
+N	restore	臺灣光復暨金門古寧頭大捷紀念日
+N	roc	中華民國開國紀念日
+N	spring	春節
+N	teachers	孔子誕辰紀念日／教師節
+N	work	補班日
+D	2025-01-01	off	roc	-	TW
+D	2025-01-27	off	eve2	-	TW
+D	2025-01-28	off	eve	-	TW
+D	2025-01-29	off	spring	-	TW
+D	2025-01-30	off	spring	-	TW
+D	2025-01-31	off	spring	-	TW
+D	2025-02-08	work	work	-	TW
+D	2025-02-12	trad	lantern	-	HKO2025
+D	2025-02-28	off	peace	-	TW
+D	2025-04-03	sub	children	2025-04-04	TW
+D	2025-04-04	off	children	-	TW
+D	2025-04-04	off	qing	-	TW
+D	2025-05-30	sub	dragon	2025-05-31	TW
+D	2025-05-31	off	dragon	-	TW
+D	2025-08-29	trad	love	-	HKO2025
+D	2025-09-06	trad	ghost	-	HKO2025
+D	2025-09-28	off	teachers	-	TW
+D	2025-09-29	sub	teachers	2025-09-28	TW
+D	2025-10-06	off	moon	-	TW
+D	2025-10-10	off	national	-	TW
+D	2025-10-24	sub	restore	2025-10-25	TW
+D	2025-10-25	off	restore	-	TW
+D	2025-10-29	trad	double	-	HKO2025
+D	2025-12-25	off	constitution	-	TW

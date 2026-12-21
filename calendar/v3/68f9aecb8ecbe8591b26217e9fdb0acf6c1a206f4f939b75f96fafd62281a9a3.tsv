@@ -1,0 +1,46 @@
+DAY3	ID	2027	gov
+S	REG	https://jdih.kemnaker.go.id/peraturan/detail/3089/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-3-tahun-2026
+S	SET	https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027
+S	SKB	https://jdih.kemnaker.go.id/asset/data_puu/2026skb003.pdf
+N	adha	Iduladha
+N	ascension	Kenaikan Yesus Kristus
+N	christmas	Natal
+N	easter	Paskah
+N	fitri	Idulfitri
+N	friday	Wafat Yesus Kristus
+N	imlek	Tahun Baru Imlek
+N	independence	Hari Kemerdekaan
+N	isra	Isra Mikraj
+N	labor	Hari Buruh Internasional
+N	maulid	Maulid Nabi Muhammad
+N	muharram	Tahun Baru Islam
+N	newyear	Tahun Baru Masehi
+N	nyepi	Hari Suci Nyepi
+N	pancasila	Hari Lahir Pancasila
+N	vesak	Hari Raya Waisak
+D	2027-01-01	off	newyear	-	REG+SET+SKB
+D	2027-01-05	off	isra	-	REG+SET+SKB
+D	2027-02-05	shared	imlek	-	REG+SET+SKB
+D	2027-02-06	off	imlek	-	REG+SET+SKB
+D	2027-03-08	off	nyepi	-	REG+SET+SKB
+D	2027-03-09	shared	fitri	-	REG+SET+SKB
+D	2027-03-10	off	fitri	-	REG+SET+SKB
+D	2027-03-11	off	fitri	-	REG+SET+SKB
+D	2027-03-12	shared	fitri	-	REG+SET+SKB
+D	2027-03-15	shared	fitri	-	REG+SET+SKB
+D	2027-03-25	shared	friday	-	REG+SET+SKB
+D	2027-03-26	off	friday	-	REG+SET+SKB
+D	2027-03-28	off	easter	-	REG+SET+SKB
+D	2027-05-01	off	labor	-	REG+SET+SKB
+D	2027-05-06	off	ascension	-	REG+SET+SKB
+D	2027-05-17	off	adha	-	REG+SET+SKB
+D	2027-05-18	shared	adha	-	REG+SET+SKB
+D	2027-05-19	shared	vesak	-	REG+SET+SKB
+D	2027-05-20	off	vesak	-	REG+SET+SKB
+D	2027-06-01	off	pancasila	-	REG+SET+SKB
+D	2027-06-06	off	muharram	-	REG+SET+SKB
+D	2027-08-15	off	maulid	-	REG+SET+SKB
+D	2027-08-17	off	independence	-	REG+SET+SKB
+D	2027-12-24	shared	christmas	-	REG+SET+SKB
+D	2027-12-25	off	christmas	-	REG+SET+SKB
+D	2027-12-26	off	isra	-	REG+SET+SKB

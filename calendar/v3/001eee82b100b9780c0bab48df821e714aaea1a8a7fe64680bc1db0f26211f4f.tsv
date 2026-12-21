@@ -1,0 +1,54 @@
+DAY3	CN	2027	public
+S	CN7	https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/content/202611/content_7085101.htm
+S	HKO2027	https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2027e.txt
+N	double	重阳节
+N	dragon	端午节
+N	eve	农历除夕
+N	ghost	中元节
+N	labor	劳动节
+N	lantern	元宵节
+N	love	七夕
+N	moon	中秋节
+N	national	国庆日
+N	ny	元旦
+N	qing	清明节
+N	spring	春节
+N	work	补班日
+D	2027-01-01	off	ny	-	CN7
+D	2027-01-02	period	ny	-	CN7
+D	2027-01-03	period	ny	-	CN7
+D	2027-01-31	work	work	-	CN7
+D	2027-02-05	off	eve	-	CN7
+D	2027-02-06	off	spring	-	CN7
+D	2027-02-07	off	spring	-	CN7
+D	2027-02-08	off	spring	-	CN7
+D	2027-02-09	period	spring	-	CN7
+D	2027-02-10	period	spring	-	CN7
+D	2027-02-11	period	spring	-	CN7
+D	2027-02-12	period	spring	-	CN7
+D	2027-02-13	period	spring	-	CN7
+D	2027-02-14	work	work	-	CN7
+D	2027-02-20	trad	lantern	-	HKO2027
+D	2027-04-03	period	qing	-	CN7
+D	2027-04-04	period	qing	-	CN7
+D	2027-04-05	off	qing	-	CN7
+D	2027-05-01	off	labor	-	CN7
+D	2027-05-02	off	labor	-	CN7
+D	2027-05-03	period	labor	-	CN7
+D	2027-05-04	period	labor	-	CN7
+D	2027-05-05	period	labor	-	CN7
+D	2027-05-08	work	work	-	CN7
+D	2027-06-09	off	dragon	-	CN7
+D	2027-08-08	trad	love	-	HKO2027
+D	2027-08-16	trad	ghost	-	HKO2027
+D	2027-09-15	off	moon	-	CN7
+D	2027-09-26	work	work	-	CN7
+D	2027-10-01	off	national	-	CN7
+D	2027-10-02	off	national	-	CN7
+D	2027-10-03	off	national	-	CN7
+D	2027-10-04	period	national	-	CN7
+D	2027-10-05	period	national	-	CN7
+D	2027-10-06	period	national	-	CN7
+D	2027-10-07	period	national	-	CN7
+D	2027-10-08	trad	double	-	HKO2027
+D	2027-10-09	work	work	-	CN7

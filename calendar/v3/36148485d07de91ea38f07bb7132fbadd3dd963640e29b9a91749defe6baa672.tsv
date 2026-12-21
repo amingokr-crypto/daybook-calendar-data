@@ -1,0 +1,45 @@
+DAY3	HK	2025	public
+S	HKC	https://www.1823.gov.hk/common/ical/tc.ics
+S	HKE	https://www.1823.gov.hk/common/ical/en.ics
+S	HKO2025	https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2025e.txt
+N	after	中秋節翌日
+N	boxing	聖誕節後假日
+N	buddha	佛誕
+N	double	重陽節
+N	dragon	端午節
+N	ghost	中元節
+N	good	耶穌受難節
+N	l1	農曆年初一
+N	l2	農曆年初二
+N	l3	農曆年初三
+N	labor	勞動節
+N	lantern	元宵節
+N	love	七夕
+N	mon	復活節星期一
+N	national	國慶日
+N	ny	元旦
+N	qing	清明節
+N	sar	香港特別行政區成立紀念日
+N	sat	耶穌受難節翌日
+N	xmas	聖誕節
+D	2025-01-01	off	ny	-	HKC+HKE
+D	2025-01-29	off	l1	-	HKC+HKE
+D	2025-01-30	off	l2	-	HKC+HKE
+D	2025-01-31	off	l3	-	HKC+HKE
+D	2025-02-12	trad	lantern	-	HKO2025
+D	2025-04-04	off	qing	-	HKC+HKE
+D	2025-04-18	off	good	-	HKC+HKE
+D	2025-04-19	off	sat	-	HKC+HKE
+D	2025-04-21	off	mon	-	HKC+HKE
+D	2025-05-01	off	labor	-	HKC+HKE
+D	2025-05-05	off	buddha	-	HKC+HKE
+D	2025-05-31	off	dragon	-	HKC+HKE
+D	2025-07-01	off	sar	-	HKC+HKE
+D	2025-08-29	trad	love	-	HKO2025
+D	2025-09-06	trad	ghost	-	HKO2025
+D	2025-10-01	off	national	-	HKC+HKE
+D	2025-10-07	off	after	-	HKC+HKE
+D	2025-10-29	off	double	-	HKC+HKE
+D	2025-10-29	trad	double	-	HKO2025
+D	2025-12-25	off	xmas	-	HKC+HKE
+D	2025-12-26	off	boxing	-	HKC+HKE

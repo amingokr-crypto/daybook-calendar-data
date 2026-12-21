@@ -1,0 +1,22 @@
+DAY3	CA	2027	public
+S	CA	https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html
+N	boxing	Boxing Day
+N	can	Canada Day
+N	good	Good Friday
+N	labor	Labor Day
+N	ny	New Year’s Day
+N	rem	Remembrance Day
+N	thank	Thanksgiving
+N	truth	National Day for Truth and Reconciliation
+N	vic	Victoria Day
+N	xmas	Christmas Day
+D	2027-01-01	off	ny	-	CA
+D	2027-03-26	off	good	-	CA
+D	2027-05-24	off	vic	-	CA
+D	2027-07-01	off	can	-	CA
+D	2027-09-06	off	labor	-	CA
+D	2027-09-30	off	truth	-	CA
+D	2027-10-11	off	thank	-	CA
+D	2027-11-11	off	rem	-	CA
+D	2027-12-25	off	xmas	-	CA
+D	2027-12-26	off	boxing	-	CA

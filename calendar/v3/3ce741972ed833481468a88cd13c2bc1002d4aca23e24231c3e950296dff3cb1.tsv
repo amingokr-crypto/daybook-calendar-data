@@ -1,0 +1,27 @@
+DAY3	QLD	2026	public
+S	AU_QLD	https://www.qld.gov.au/recreation/travel/holidays/public
+N	anz	Anzac Day
+N	aus	Australia Day
+N	boxing	Boxing Day
+N	early	Christmas Eve 18–24h
+N	easter	Easter Sunday
+N	good	Good Friday
+N	king	King’s Birthday
+N	labor	Labor Day
+N	mon	Easter Monday
+N	ny	New Year’s Day
+N	sat	Day after Good Friday
+N	xmas	Christmas Day
+D	2026-01-01	off	ny	-	AU_QLD
+D	2026-01-26	off	aus	-	AU_QLD
+D	2026-04-03	off	good	-	AU_QLD
+D	2026-04-04	off	sat	-	AU_QLD
+D	2026-04-05	off	easter	-	AU_QLD
+D	2026-04-06	off	mon	-	AU_QLD
+D	2026-04-25	off	anz	-	AU_QLD
+D	2026-05-04	off	labor	-	AU_QLD
+D	2026-10-05	off	king	-	AU_QLD
+D	2026-12-24	part	early	-	AU_QLD
+D	2026-12-25	off	xmas	-	AU_QLD
+D	2026-12-26	off	boxing	-	AU_QLD
+D	2026-12-28	sub	boxing	2026-12-26	AU_QLD

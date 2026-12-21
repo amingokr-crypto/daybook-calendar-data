@@ -1,0 +1,22 @@
+DAY3	SK	2027	public
+S	CA_SK	https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays
+N	can	Canada Day
+N	family	Family Day
+N	good	Good Friday
+N	labor	Labor Day
+N	ny	New Year’s Day
+N	rem	Remembrance Day
+N	sk	Saskatchewan Day
+N	thank	Thanksgiving
+N	vic	Victoria Day
+N	xmas	Christmas Day
+D	2027-01-01	off	ny	-	CA_SK
+D	2027-02-15	off	family	-	CA_SK
+D	2027-03-26	off	good	-	CA_SK
+D	2027-05-24	off	vic	-	CA_SK
+D	2027-07-01	off	can	-	CA_SK
+D	2027-08-02	off	sk	-	CA_SK
+D	2027-09-06	off	labor	-	CA_SK
+D	2027-10-11	off	thank	-	CA_SK
+D	2027-11-11	off	rem	-	CA_SK
+D	2027-12-25	off	xmas	-	CA_SK

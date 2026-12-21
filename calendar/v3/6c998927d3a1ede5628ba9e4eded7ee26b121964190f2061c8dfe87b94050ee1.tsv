@@ -1,0 +1,25 @@
+DAY3	US	2028	federal
+S	US	https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+N	col	Columbus Day
+N	ind	Independence Day
+N	june	Juneteenth
+N	labor	Labor Day
+N	mem	Memorial Day
+N	mlk	Birthday of Martin Luther King, Jr.
+N	ny	New Year’s Day
+N	thank	Thanksgiving
+N	vet	Veterans Day
+N	wash	Washington’s Birthday
+N	xmas	Christmas Day
+D	2028-01-01	info	ny	2027-12-31	US
+D	2028-01-17	off	mlk	-	US
+D	2028-02-21	off	wash	-	US
+D	2028-05-29	off	mem	-	US
+D	2028-06-19	off	june	-	US
+D	2028-07-04	off	ind	-	US
+D	2028-09-04	off	labor	-	US
+D	2028-10-09	off	col	-	US
+D	2028-11-10	sub	vet	2028-11-11	US
+D	2028-11-11	info	vet	-	US
+D	2028-11-23	off	thank	-	US
+D	2028-12-25	off	xmas	-	US

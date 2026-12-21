@@ -1,0 +1,43 @@
+DAY3	KR	2027	public
+S	KR7	https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=431
+S	KRLAW	https://www.law.go.kr/lsInfoP.do?chrClsCd=010102&lsiSeq=285779&viewCls=lsRvsDocInfoR
+S	MOIS	https://www.mois.go.kr/frt/sub/a06/b08/nationalHoliday_4/screen.do
+N	arbor	식목일
+N	buddha	부처님오신날
+N	children	어린이날
+N	chu	추석
+N	gae	개천절
+N	hangul	한글날
+N	honor	현충일
+N	kconst	제헌절
+N	labor	노동절
+N	lib	광복절
+N	march	삼일절
+N	ny	신정
+N	seol	설날
+N	xmas	성탄절
+D	2027-01-01	off	ny	-	KR7+KRLAW
+D	2027-02-06	off	seol	-	KR7+KRLAW
+D	2027-02-07	off	seol	-	KR7+KRLAW
+D	2027-02-08	off	seol	-	KR7+KRLAW
+D	2027-02-09	sub	seol	2027-02-07	KR7+KRLAW
+D	2027-03-01	off	march	-	KR7+KRLAW
+D	2027-04-05	memo	arbor	-	MOIS
+D	2027-05-01	off	labor	-	KR7+KRLAW
+D	2027-05-03	sub	labor	2027-05-01	KR7+KRLAW
+D	2027-05-05	off	children	-	KR7+KRLAW
+D	2027-05-13	off	buddha	-	KR7+KRLAW
+D	2027-06-06	off	honor	-	KR7+KRLAW
+D	2027-07-17	off	kconst	-	KR7+KRLAW
+D	2027-07-19	sub	kconst	2027-07-17	KR7+KRLAW
+D	2027-08-15	off	lib	-	KR7+KRLAW
+D	2027-08-16	sub	lib	2027-08-15	KR7+KRLAW
+D	2027-09-14	off	chu	-	KR7+KRLAW
+D	2027-09-15	off	chu	-	KR7+KRLAW
+D	2027-09-16	off	chu	-	KR7+KRLAW
+D	2027-10-03	off	gae	-	KR7+KRLAW
+D	2027-10-04	sub	gae	2027-10-03	KR7+KRLAW
+D	2027-10-09	off	hangul	-	KR7+KRLAW
+D	2027-10-11	sub	hangul	2027-10-09	KR7+KRLAW
+D	2027-12-25	off	xmas	-	KR7+KRLAW
+D	2027-12-27	sub	xmas	2027-12-25	KR7+KRLAW

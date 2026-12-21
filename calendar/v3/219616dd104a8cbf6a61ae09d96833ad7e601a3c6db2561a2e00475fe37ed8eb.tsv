@@ -1,0 +1,22 @@
+DAY3	SK	2026	public
+S	CA_SK	https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays
+N	can	Canada Day
+N	family	Family Day
+N	good	Good Friday
+N	labor	Labor Day
+N	ny	New Year’s Day
+N	rem	Remembrance Day
+N	sk	Saskatchewan Day
+N	thank	Thanksgiving
+N	vic	Victoria Day
+N	xmas	Christmas Day
+D	2026-01-01	off	ny	-	CA_SK
+D	2026-02-16	off	family	-	CA_SK
+D	2026-04-03	off	good	-	CA_SK
+D	2026-05-18	off	vic	-	CA_SK
+D	2026-07-01	off	can	-	CA_SK
+D	2026-08-03	off	sk	-	CA_SK
+D	2026-09-07	off	labor	-	CA_SK
+D	2026-10-12	off	thank	-	CA_SK
+D	2026-11-11	off	rem	-	CA_SK
+D	2026-12-25	off	xmas	-	CA_SK

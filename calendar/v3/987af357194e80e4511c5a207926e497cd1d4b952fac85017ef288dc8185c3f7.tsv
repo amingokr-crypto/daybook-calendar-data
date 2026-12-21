@@ -1,0 +1,47 @@
+DAY3	TW	2026	gov
+S	HKO2026	https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt
+S	TW	https://data.gov.tw/dataset/14718
+N	children	兒童節
+N	constitution	行憲紀念日
+N	double	重陽節
+N	dragon	端午節
+N	eve	農曆除夕
+N	eve2	小年夜
+N	ghost	中元節
+N	labor	勞動節
+N	lantern	元宵節
+N	love	七夕
+N	moon	中秋節
+N	national	國慶日
+N	peace	和平紀念日
+N	qing	清明節
+N	restore	臺灣光復暨金門古寧頭大捷紀念日
+N	roc	中華民國開國紀念日
+N	spring	春節
+N	teachers	孔子誕辰紀念日／教師節
+D	2026-01-01	off	roc	-	TW
+D	2026-02-15	off	eve2	-	TW
+D	2026-02-16	off	eve	-	TW
+D	2026-02-17	off	spring	-	TW
+D	2026-02-18	off	spring	-	TW
+D	2026-02-19	off	spring	-	TW
+D	2026-02-20	sub	eve2	2026-02-15	TW
+D	2026-02-27	sub	peace	2026-02-28	TW
+D	2026-02-28	off	peace	-	TW
+D	2026-03-03	trad	lantern	-	HKO2026
+D	2026-04-03	sub	children	2026-04-04	TW
+D	2026-04-04	off	children	-	TW
+D	2026-04-05	off	qing	-	TW
+D	2026-04-06	sub	qing	2026-04-05	TW
+D	2026-05-01	off	labor	-	TW
+D	2026-06-19	off	dragon	-	TW
+D	2026-08-19	trad	love	-	HKO2026
+D	2026-08-27	trad	ghost	-	HKO2026
+D	2026-09-25	off	moon	-	TW
+D	2026-09-28	off	teachers	-	TW
+D	2026-10-09	sub	national	2026-10-10	TW
+D	2026-10-10	off	national	-	TW
+D	2026-10-18	trad	double	-	HKO2026
+D	2026-10-25	off	restore	-	TW
+D	2026-10-26	sub	restore	2026-10-25	TW
+D	2026-12-25	off	constitution	-	TW

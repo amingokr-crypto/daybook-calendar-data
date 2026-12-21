@@ -1,0 +1,25 @@
+DAY3	US	2029	federal
+S	US	https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+N	col	Columbus Day
+N	ind	Independence Day
+N	june	Juneteenth
+N	labor	Labor Day
+N	mem	Memorial Day
+N	mlk	Birthday of Martin Luther King, Jr.
+N	ny	New Year’s Day
+N	thank	Thanksgiving
+N	vet	Veterans Day
+N	wash	Washington’s Birthday
+N	xmas	Christmas Day
+D	2029-01-01	off	ny	-	US
+D	2029-01-15	off	mlk	-	US
+D	2029-02-19	off	wash	-	US
+D	2029-05-28	off	mem	-	US
+D	2029-06-19	off	june	-	US
+D	2029-07-04	off	ind	-	US
+D	2029-09-03	off	labor	-	US
+D	2029-10-08	off	col	-	US
+D	2029-11-11	info	vet	-	US
+D	2029-11-12	sub	vet	2029-11-11	US
+D	2029-11-22	off	thank	-	US
+D	2029-12-25	off	xmas	-	US
