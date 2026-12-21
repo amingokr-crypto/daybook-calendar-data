@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       operation:
-        description: 'TEST ONLY. Use a separate verified Healthchecks email channel and a short-lived test check.'
+        description: 'TEST ONLY. Use a separate verified Monitor.io heartbeat with the verified owner address.'
         type: choice
         required: true
         options: [preflight, arm, fail, recover]
@@ -30,7 +30,7 @@ jobs:
           import os,re,time,sys,urllib.request
           mode=os.environ["MODE"]
           url=os.environ.pop("ENDPOINT","")
-          valid=os.environ.get("DISTINCT")=="true" and bool(re.fullmatch(r"https://hc-ping\.com/[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}",url))
+          valid=os.environ.get("DISTINCT")=="true" and bool(re.fullmatch(r"https://ingest\.monitor\.io/p/[A-Za-z0-9_-]{16,96}/[A-Za-z0-9_-]{4,96}",url))
           if mode=="preflight":
               print("TEST preflight. No signals sent. Isolated endpoint ready:",valid)
               sys.exit(0)
@@ -41,10 +41,11 @@ jobs:
               for i in range(1,4):
                   print("TEST simulated source unavailable, attempt",i)
                   time.sleep(i)
-              url+="/fail"
+              url+="?state=fail"
           try:
-              with urllib.request.build_opener(Deny()).open(url,timeout=15) as resp:
-                  ok=resp.status==200 and resp.read(32).strip().lower()==b"ok"
+              request=urllib.request.Request(url,headers={"User-Agent":"DaybookCalendar/1.0 (isolated notification test)"})
+              with urllib.request.build_opener(Deny()).open(request,timeout=15) as resp:
+                  ok=200<=resp.status<300
           except Exception:ok=False
           if not ok:sys.exit("TEST endpoint did not acknowledge this signal")
           print("TEST endpoint acknowledged",mode,"; email delivery remains unverified.")

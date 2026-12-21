@@ -26,7 +26,7 @@ jobs:
           trap 'rm -f "$RUNNER_TEMP/ro"' EXIT
           echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/hosts"
           export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/ro -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/hosts"
-          pin='9e8976887a86b76fa4240bd52de98ac757f06cd8'
+          pin='9b09bb8a6feb54a86dec7165d1f0830be939e427'
           dst="$RUNNER_TEMP/collector"
           git init -q "$dst"
           git -C "$dst" fetch -q --no-tags --depth=1 git@github.com:amingokr-crypto/daybook-calendar-sync.git "$pin"
@@ -151,6 +151,7 @@ jobs:
         if: always() && !cancelled() && github.event_name == 'schedule' && github.run_attempt == '1' && steps.cold.outcome == 'success' && vars.DAYBOOK_EXTERNAL_ENABLED == '1'
         shell: bash
         env:
+          ENABLE_EXTERNAL: ${{ vars.DAYBOOK_EXTERNAL_ENABLED }}
           REGION: ${{ secrets.DAYBOOK_AREA_PING }}
           BACKUP: ${{ secrets.DAYBOOK_MIRROR_PING }}
           PRODUCTION: ${{ secrets.DAYBOOK_HEALTH_PING }}
@@ -158,21 +159,6 @@ jobs:
           STAGE_STATUS: ${{ steps.staged.outcome }}
         run: |
           set -euo pipefail
-          live="$GITHUB_WORKSPACE/data/health.json"
-          jq -e --arg id "$GITHUB_RUN_ID" '.runId==$id and .event=="schedule" and .attempt=="1" and .confirmed>0' "$live" >/dev/null
-          signal() {
-            local url=$1 state=$2
-            [[ -n "$url" ]] || return 0
-            [[ "$url" =~ ^https://hc-ping\.com/[0-9a-fA-F-]{36}$ && "$url" != "$PRODUCTION" && "$REGION" != "$BACKUP" ]] || return 1
-            [[ "$state" == success ]] || url="$url/fail"
-            [[ "$(curl --silent --fail --proto '=https' --max-time 15 --retry 2 --max-redirs 0 "$url")" == OK ]]
-          }
-          regions=failure
-          if jq -e '(.persistent|length)==0 and (.scheduledAlerts|length)==0' "$live" >/dev/null; then regions=success; fi
-          result=0
-          signal "$REGION" "$regions" || result=1
-          if [[ "$BACKUP_STATUS" != skipped ]]; then
-            if [[ "$STAGE_STATUS" != success ]]; then BACKUP_STATUS=failure; fi
-            signal "$BACKUP" "$BACKUP_STATUS" || result=1
-          fi
-          exit "$result"
+          cd "$RUNNER_TEMP/collector"
+          export PYTHONPATH="$RUNNER_TEMP/lib"
+          /usr/bin/python3 consumer270.py regional "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/regions-status" 2>&1
