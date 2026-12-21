@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     env:
+      REPAIR_IDLE: ${{ vars.DAYBOOK_REPAIR_IDLE }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - name: Verify freshness, publication and an independent consumer download
@@ -25,18 +26,19 @@ jobs:
           repo="$GITHUB_REPOSITORY"
           git clone -q --depth 1 "https://github.com/$repo.git" data
           cd data
-          stamp=$(jq -er .lastSuccessfulCheckAt health.json)
+          stamp=$(jq -er '.lastScheduledCheck | select(.event=="schedule") | .lastSuccessfulCheckAt' health.json)
           age=$(( $(date -u +%s) - $(date -ud "$stamp" +%s) ))
-          if ((age >= 172800 && age < 259200)); then
+          if [[ "$REPAIR_IDLE" == 1 ]] && ((age >= 129600 && age < 216000)); then
             state=$(gh api "repos/$repo/actions/workflows/refresh.yml" --jq .state)
-            if [ "$state" = disabled_inactivity ]; then gh workflow enable refresh.yml -R "$repo"; fi
             last=$(gh run list -R "$repo" -w refresh.yml --event workflow_dispatch -L 1 --json createdAt --jq '.[0].createdAt // empty')
-            if [[ -z "$last" ]] || (( $(date -ud "$last" +%s) < $(date -ud "$stamp" +%s) )); then
+            if [[ "$state" == disabled_inactivity && ( -z "$last" || "$last" < "$stamp" ) ]]; then
+              [[ "$(gh api "repos/$repo/actions/workflows/refresh.yml" --jq .state)" == disabled_inactivity ]]
+              gh workflow enable refresh.yml -R "$repo"
               gh workflow run refresh.yml --ref main -R "$repo"
             fi
           fi
           if ((age >= 604800)); then echo "severity=7d" >> "$GITHUB_ENV"; fi
-          ((age >= -300 && age < 259200))
+          ((age >= -300 && age < 129600))
           tag="calendar-$(jq -r .revision health.json)"
           test "$(gh release view -R "$repo" --json tagName -q .tagName)" = "$tag"
           gh release download -R "$repo" "$tag" -p manifest.v1 -D "$RUNNER_TEMP"
@@ -56,7 +58,15 @@ jobs:
           [[ "$h" =~ ^[0-9a-f]{64}$ ]]
           curl -fsS --max-time 30 --retry 2 "$root/packs/$h.tsv" -o "$RUNNER_TEMP/sample"
           echo "$h  $RUNNER_TEMP/sample" | sha256sum -c -
-          jq -e '.confirmed>0 and (.persistent|length==0)' health.json >/dev/null
+          curl -fsS --max-time 25 --retry 2 "$root/channel.v3" -o "$RUNNER_TEMP/entry"
+          cmp "$RUNNER_TEMP/entry" channel.v3
+          head -1 channel.v3 | base64 -d > "$RUNNER_TEMP/sig"
+          tail -n +2 channel.v3 | openssl dgst -sha256 -verify "$RUNNER_TEMP/key.der" -keyform DER -signature "$RUNNER_TEMP/sig"
+          hash=$(awk -F '\t' 'NR==2 && $1=="DB3" {print $4}' channel.v3)
+          [[ "$hash" =~ ^[0-9a-f]{64}$ ]]
+          curl -fsS --max-time 30 --retry 2 "$root/v3/$hash.tsv" -o "$RUNNER_TEMP/db3"
+          echo "$hash  $RUNNER_TEMP/db3" | sha256sum -c -
+          jq -e '.confirmed>0 and (.persistent|length==0) and (.scheduledAlerts|length==0)' health.json >/dev/null
       - name: Report an unresolved interruption
         if: failure()
         run: |

@@ -26,7 +26,7 @@ jobs:
           trap 'rm -f "$RUNNER_TEMP/ro"' EXIT
           echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/hosts"
           export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/ro -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/hosts"
-          pin='46f408da122c281913569194a25c72f1fbe3fd24'
+          pin='ec366e8905ae61451552d9ae1f09b320a6620cb3'
           dst="$RUNNER_TEMP/collector"
           git init -q "$dst"
           git -C "$dst" fetch -q --no-tags --depth=1 git@github.com:amingokr-crypto/daybook-calendar-sync.git "$pin"
@@ -47,6 +47,7 @@ jobs:
       - name: Check official sources and seal revisions
         id: pack
         env:
+          DAYBOOK_MIRROR: ${{ vars.VERIFIED_MIRROR_ROOT }}
           CALENDAR_ORIGIN: ${{ vars.CALENDAR_ORIGIN }}
           SYNC_KEY: ${{ secrets.CALENDAR_SIGN }}
         shell: bash
@@ -68,8 +69,8 @@ jobs:
           [[ "$REV" =~ ^[0-9]{14}$ ]]
           git config user.name 'Daybook Calendar'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- packs manifest.v1 channel.v2 health.json
-          test -z "$(git diff --cached --name-only | grep -Ev '^(packs/[0-9a-f]{64}\.tsv|channel\.v2|manifest\.v1|health\.json)$' || true)"
+          git add -- packs v3 manifest.v1 channel.v2 channel.v3 health.json
+          test -z "$(git diff --cached --name-only | grep -Ev '^((packs|v3)/[0-9a-f]{64}\.tsv|channel\.v[23]|manifest\.v1|health\.json)$' || true)"
           if ! git diff --cached --quiet; then
             git commit -qm "Calendar verification $(date -u +%F)"
             git -c credential.helper='!gh auth git-credential' push origin main
@@ -79,4 +80,33 @@ jobs:
           fi
           gh release download "calendar-$REV" --repo "$GITHUB_REPOSITORY" -p manifest.v1 -D "$RUNNER_TEMP"
           cmp manifest.v1 "$RUNNER_TEMP/manifest.v1"
-
+      - name: Verify cold public reader
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/collector"
+          export PYTHONPATH="$RUNNER_TEMP/lib"
+          for delay in 0 20 60; do
+            sleep "$delay"
+            if /usr/bin/python3 consumer270.py read "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/public-read" 2>&1; then exit 0; fi
+          done
+          exit 1
+      - name: Report only a new scheduled publication check
+        if: github.event_name == 'schedule' && github.run_attempt == '1'
+        shell: bash
+        env:
+          ENABLE_EXTERNAL: ${{ vars.DAYBOOK_EXTERNAL_ENABLED }}
+          DAYBOOK_PING: ${{ secrets.DAYBOOK_HEALTH_PING }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/collector"
+          export PYTHONPATH="$RUNNER_TEMP/lib"
+          /usr/bin/python3 consumer270.py ping "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/ping-status" 2>&1
+      - name: Check mirror separately when enabled
+        if: always() && vars.VERIFIED_MIRROR_ROOT != '' && steps.pack.outcome == 'success'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/collector"
+          export PYTHONPATH="$RUNNER_TEMP/lib"
+          /usr/bin/python3 consumer270.py mirror "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/mirror-status" 2>&1
