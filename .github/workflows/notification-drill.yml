@@ -1,0 +1,52 @@
+name: Daybook notification drill (isolated)
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: 'TEST ONLY. Use a separate verified Healthchecks email channel and a short-lived test check.'
+        type: choice
+        required: true
+        options: [preflight, arm, fail, recover]
+        default: preflight
+permissions: {}
+concurrency:
+  group: isolated-email-drill
+  cancel-in-progress: false
+jobs:
+  drill:
+    if: github.repository == 'amingokr-crypto/daybook-calendar-data' && github.ref == 'refs/heads/main' && github.actor == github.repository_owner && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Check TEST routing and send only to the isolated check
+        shell: bash
+        env:
+          MODE: ${{ inputs.operation }}
+          ENDPOINT: ${{ secrets.DAYBOOK_TEST_PING }}
+          DISTINCT: ${{ secrets.DAYBOOK_TEST_PING != secrets.DAYBOOK_HEALTH_PING && secrets.DAYBOOK_TEST_PING != secrets.DAYBOOK_AREA_PING && secrets.DAYBOOK_TEST_PING != secrets.DAYBOOK_MIRROR_PING }}
+        run: |
+          set -euo pipefail
+          python3 -I - <<'PY'
+          import os,re,time,sys,urllib.request
+          mode=os.environ["MODE"]
+          url=os.environ.pop("ENDPOINT","")
+          valid=os.environ.get("DISTINCT")=="true" and bool(re.fullmatch(r"https://hc-ping\.com/[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}",url))
+          if mode=="preflight":
+              print("TEST preflight. No signals sent. Isolated endpoint ready:",valid)
+              sys.exit(0)
+          if mode not in ("arm","fail","recover") or not valid:sys.exit("TEST check is missing or not isolated")
+          class Deny(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args):return None
+          if mode=="fail":
+              for i in range(1,4):
+                  print("TEST simulated source unavailable, attempt",i)
+                  time.sleep(i)
+              url+="/fail"
+          try:
+              with urllib.request.build_opener(Deny()).open(url,timeout=15) as resp:
+                  ok=resp.status==200 and resp.read(32).strip().lower()==b"ok"
+          except Exception:ok=False
+          if not ok:sys.exit("TEST endpoint did not acknowledge this signal")
+          print("TEST endpoint acknowledged",mode,"; email delivery remains unverified.")
+          if mode=="fail":sys.exit("TEST controlled fault after three simulated attempts; production unaffected.")
+          PY
