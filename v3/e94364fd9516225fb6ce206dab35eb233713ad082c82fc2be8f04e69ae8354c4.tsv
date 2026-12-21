@@ -1,0 +1,22 @@
+DAY3	SCT	2026	public
+S	GB	https://www.gov.uk/bank-holidays.json
+N	andrew	St Andrew’s Day
+N	boxing	Boxing Day
+N	cup	World Cup bank holiday
+N	good	Good Friday
+N	jan	2 January
+N	may	Early May bank holiday
+N	ny	New Year’s Day
+N	spr	Spring bank holiday
+N	sum	Summer bank holiday
+N	xmas	Christmas Day
+D	2026-01-01	off	ny	-	GB
+D	2026-01-02	off	jan	-	GB
+D	2026-04-03	off	good	-	GB
+D	2026-05-04	off	may	-	GB
+D	2026-05-25	off	spr	-	GB
+D	2026-06-15	off	cup	-	GB
+D	2026-08-03	off	sum	-	GB
+D	2026-11-30	off	andrew	-	GB
+D	2026-12-25	off	xmas	-	GB
+D	2026-12-28	sub	boxing	2026-12-26	GB

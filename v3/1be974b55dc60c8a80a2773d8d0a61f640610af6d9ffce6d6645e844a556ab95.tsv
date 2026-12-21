@@ -1,0 +1,45 @@
+DAY3	HK	2027	public
+S	HKC	https://www.1823.gov.hk/common/ical/tc.ics
+S	HKE	https://www.1823.gov.hk/common/ical/en.ics
+S	HKO2027	https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2027e.txt
+N	after	中秋節翌日
+N	boxing	聖誕節後假日
+N	buddha	佛誕
+N	double	重陽節
+N	dragon	端午節
+N	ghost	中元節
+N	good	耶穌受難節
+N	l1	農曆年初一
+N	l3	農曆年初三
+N	l4	農曆年初四
+N	labor	勞動節
+N	lantern	元宵節
+N	love	七夕
+N	mon	復活節星期一
+N	national	國慶日
+N	ny	元旦
+N	qing	清明節
+N	sar	香港特別行政區成立紀念日
+N	sat	耶穌受難節翌日
+N	xmas	聖誕節
+D	2027-01-01	off	ny	-	HKC+HKE
+D	2027-02-06	off	l1	-	HKC+HKE
+D	2027-02-08	off	l3	-	HKC+HKE
+D	2027-02-09	sub	l4	2027-02-07	HKC+HKE
+D	2027-02-20	trad	lantern	-	HKO2027
+D	2027-03-26	off	good	-	HKC+HKE
+D	2027-03-27	off	sat	-	HKC+HKE
+D	2027-03-29	off	mon	-	HKC+HKE
+D	2027-04-05	off	qing	-	HKC+HKE
+D	2027-05-01	off	labor	-	HKC+HKE
+D	2027-05-13	off	buddha	-	HKC+HKE
+D	2027-06-09	off	dragon	-	HKC+HKE
+D	2027-07-01	off	sar	-	HKC+HKE
+D	2027-08-08	trad	love	-	HKO2027
+D	2027-08-16	trad	ghost	-	HKO2027
+D	2027-09-16	off	after	-	HKC+HKE
+D	2027-10-01	off	national	-	HKC+HKE
+D	2027-10-08	off	double	-	HKC+HKE
+D	2027-10-08	trad	double	-	HKO2027
+D	2027-12-25	off	xmas	-	HKC+HKE
+D	2027-12-27	off	boxing	-	HKC+HKE

@@ -1,0 +1,24 @@
+DAY3	US	2030	federal
+S	US	https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+N	col	Columbus Day
+N	ind	Independence Day
+N	june	Juneteenth
+N	labor	Labor Day
+N	mem	Memorial Day
+N	mlk	Birthday of Martin Luther King, Jr.
+N	ny	New Year’s Day
+N	thank	Thanksgiving
+N	vet	Veterans Day
+N	wash	Washington’s Birthday
+N	xmas	Christmas Day
+D	2030-01-01	off	ny	-	US
+D	2030-01-21	off	mlk	-	US
+D	2030-02-18	off	wash	-	US
+D	2030-05-27	off	mem	-	US
+D	2030-06-19	off	june	-	US
+D	2030-07-04	off	ind	-	US
+D	2030-09-02	off	labor	-	US
+D	2030-10-14	off	col	-	US
+D	2030-11-11	off	vet	-	US
+D	2030-11-28	off	thank	-	US
+D	2030-12-25	off	xmas	-	US

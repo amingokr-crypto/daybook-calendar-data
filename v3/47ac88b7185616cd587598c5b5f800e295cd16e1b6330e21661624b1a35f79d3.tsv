@@ -1,0 +1,59 @@
+DAY3	CN	2026	public
+S	CN6	https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+S	HKO2026	https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt
+N	double	重阳节
+N	dragon	端午节
+N	eve	农历除夕
+N	ghost	中元节
+N	labor	劳动节
+N	lantern	元宵节
+N	love	七夕
+N	moon	中秋节
+N	national	国庆日
+N	ny	元旦
+N	qing	清明节
+N	spring	春节
+N	work	补班日
+D	2026-01-01	off	ny	-	CN6
+D	2026-01-02	period	ny	-	CN6
+D	2026-01-03	period	ny	-	CN6
+D	2026-01-04	work	work	-	CN6
+D	2026-02-14	work	work	-	CN6
+D	2026-02-15	period	spring	-	CN6
+D	2026-02-16	off	eve	-	CN6
+D	2026-02-17	off	spring	-	CN6
+D	2026-02-18	off	spring	-	CN6
+D	2026-02-19	off	spring	-	CN6
+D	2026-02-20	period	spring	-	CN6
+D	2026-02-21	period	spring	-	CN6
+D	2026-02-22	period	spring	-	CN6
+D	2026-02-23	period	spring	-	CN6
+D	2026-02-28	work	work	-	CN6
+D	2026-03-03	trad	lantern	-	HKO2026
+D	2026-04-04	period	qing	-	CN6
+D	2026-04-05	off	qing	-	CN6
+D	2026-04-06	period	qing	-	CN6
+D	2026-05-01	off	labor	-	CN6
+D	2026-05-02	off	labor	-	CN6
+D	2026-05-03	period	labor	-	CN6
+D	2026-05-04	period	labor	-	CN6
+D	2026-05-05	period	labor	-	CN6
+D	2026-05-09	work	work	-	CN6
+D	2026-06-19	off	dragon	-	CN6
+D	2026-06-20	period	dragon	-	CN6
+D	2026-06-21	period	dragon	-	CN6
+D	2026-08-19	trad	love	-	HKO2026
+D	2026-08-27	trad	ghost	-	HKO2026
+D	2026-09-20	work	work	-	CN6
+D	2026-09-25	off	moon	-	CN6
+D	2026-09-26	period	moon	-	CN6
+D	2026-09-27	period	moon	-	CN6
+D	2026-10-01	off	national	-	CN6
+D	2026-10-02	off	national	-	CN6
+D	2026-10-03	off	national	-	CN6
+D	2026-10-04	period	national	-	CN6
+D	2026-10-05	period	national	-	CN6
+D	2026-10-06	period	national	-	CN6
+D	2026-10-07	period	national	-	CN6
+D	2026-10-10	work	work	-	CN6
+D	2026-10-18	trad	double	-	HKO2026

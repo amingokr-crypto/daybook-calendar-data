@@ -1,0 +1,44 @@
+DAY3	ID	2026	gov
+S	SET	https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026
+S	SKB	https://jdih.kemnaker.go.id/asset/data_puu/2025kb002.pdf
+N	adha	Iduladha
+N	ascension	Kenaikan Yesus Kristus
+N	christmas	Natal
+N	easter	Paskah
+N	fitri	Idulfitri
+N	friday	Wafat Yesus Kristus
+N	imlek	Tahun Baru Imlek
+N	independence	Hari Kemerdekaan
+N	isra	Isra Mikraj
+N	labor	Hari Buruh Internasional
+N	maulid	Maulid Nabi Muhammad
+N	muharram	Tahun Baru Islam
+N	newyear	Tahun Baru Masehi
+N	nyepi	Hari Suci Nyepi
+N	pancasila	Hari Lahir Pancasila
+N	vesak	Hari Raya Waisak
+D	2026-01-01	off	newyear	-	SET+SKB
+D	2026-01-16	off	isra	-	SET+SKB
+D	2026-02-16	shared	imlek	-	SET+SKB
+D	2026-02-17	off	imlek	-	SET+SKB
+D	2026-03-18	shared	nyepi	-	SET+SKB
+D	2026-03-19	off	nyepi	-	SET+SKB
+D	2026-03-20	shared	fitri	-	SET+SKB
+D	2026-03-21	off	fitri	-	SET+SKB
+D	2026-03-22	off	fitri	-	SET+SKB
+D	2026-03-23	shared	fitri	-	SET+SKB
+D	2026-03-24	shared	fitri	-	SET+SKB
+D	2026-04-03	off	friday	-	SET+SKB
+D	2026-04-05	off	easter	-	SET+SKB
+D	2026-05-01	off	labor	-	SET+SKB
+D	2026-05-14	off	ascension	-	SET+SKB
+D	2026-05-15	shared	ascension	-	SET+SKB
+D	2026-05-27	off	adha	-	SET+SKB
+D	2026-05-28	shared	adha	-	SET+SKB
+D	2026-05-31	off	vesak	-	SET+SKB
+D	2026-06-01	off	pancasila	-	SET+SKB
+D	2026-06-16	off	muharram	-	SET+SKB
+D	2026-08-17	off	independence	-	SET+SKB
+D	2026-08-25	off	maulid	-	SET+SKB
+D	2026-12-24	shared	christmas	-	SET+SKB
+D	2026-12-25	off	christmas	-	SET+SKB

@@ -1,0 +1,22 @@
+DAY3	NIR	2027	public
+S	GB	https://www.gov.uk/bank-holidays.json
+N	boxing	Boxing Day
+N	boyne	Battle of the Boyne
+N	good	Good Friday
+N	may	Early May bank holiday
+N	mon	Easter Monday
+N	ny	New Year’s Day
+N	patrick	St Patrick’s Day
+N	spr	Spring bank holiday
+N	sum	Summer bank holiday
+N	xmas	Christmas Day
+D	2027-01-01	off	ny	-	GB
+D	2027-03-17	off	patrick	-	GB
+D	2027-03-26	off	good	-	GB
+D	2027-03-29	off	mon	-	GB
+D	2027-05-03	off	may	-	GB
+D	2027-05-31	off	spr	-	GB
+D	2027-07-12	off	boyne	-	GB
+D	2027-08-30	off	sum	-	GB
+D	2027-12-27	sub	xmas	2027-12-25	GB
+D	2027-12-28	sub	boxing	2027-12-26	GB

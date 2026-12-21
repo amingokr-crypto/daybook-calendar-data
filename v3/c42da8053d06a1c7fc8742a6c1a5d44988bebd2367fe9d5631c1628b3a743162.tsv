@@ -1,0 +1,25 @@
+DAY3	US	2026	federal
+S	US	https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+N	col	Columbus Day
+N	ind	Independence Day
+N	june	Juneteenth
+N	labor	Labor Day
+N	mem	Memorial Day
+N	mlk	Birthday of Martin Luther King, Jr.
+N	ny	New Year’s Day
+N	thank	Thanksgiving
+N	vet	Veterans Day
+N	wash	Washington’s Birthday
+N	xmas	Christmas Day
+D	2026-01-01	off	ny	-	US
+D	2026-01-19	off	mlk	-	US
+D	2026-02-16	off	wash	-	US
+D	2026-05-25	off	mem	-	US
+D	2026-06-19	off	june	-	US
+D	2026-07-03	sub	ind	2026-07-04	US
+D	2026-07-04	info	ind	-	US
+D	2026-09-07	off	labor	-	US
+D	2026-10-12	off	col	-	US
+D	2026-11-11	off	vet	-	US
+D	2026-11-26	off	thank	-	US
+D	2026-12-25	off	xmas	-	US

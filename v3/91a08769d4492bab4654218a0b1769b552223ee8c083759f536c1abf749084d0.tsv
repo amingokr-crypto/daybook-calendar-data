@@ -1,0 +1,27 @@
+DAY3	NSW	2027	public
+S	AU_NSW	https://www.nsw.gov.au/about-nsw/public-holidays
+N	anz	Anzac Day
+N	aus	Australia Day
+N	boxing	Boxing Day
+N	easter	Easter Sunday
+N	good	Good Friday
+N	king	King’s Birthday
+N	labor	Labor Day
+N	mon	Easter Monday
+N	ny	New Year’s Day
+N	sat	Day after Good Friday
+N	xmas	Christmas Day
+D	2027-01-01	off	ny	-	AU_NSW
+D	2027-01-26	off	aus	-	AU_NSW
+D	2027-03-26	off	good	-	AU_NSW
+D	2027-03-27	off	sat	-	AU_NSW
+D	2027-03-28	off	easter	-	AU_NSW
+D	2027-03-29	off	mon	-	AU_NSW
+D	2027-04-25	off	anz	-	AU_NSW
+D	2027-04-26	sub	anz	2027-04-25	AU_NSW
+D	2027-06-14	off	king	-	AU_NSW
+D	2027-10-04	off	labor	-	AU_NSW
+D	2027-12-25	off	xmas	-	AU_NSW
+D	2027-12-26	off	boxing	-	AU_NSW
+D	2027-12-27	sub	xmas	2027-12-25	AU_NSW
+D	2027-12-28	sub	boxing	2027-12-26	AU_NSW

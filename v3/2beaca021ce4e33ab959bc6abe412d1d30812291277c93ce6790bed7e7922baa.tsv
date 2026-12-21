@@ -1,0 +1,45 @@
+DAY3	HK	2026	public
+S	HKC	https://www.1823.gov.hk/common/ical/tc.ics
+S	HKE	https://www.1823.gov.hk/common/ical/en.ics
+S	HKO2026	https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt
+N	after	中秋節翌日
+N	boxing	聖誕節後假日
+N	buddha	佛誕
+N	double	重陽節
+N	dragon	端午節
+N	ghost	中元節
+N	good	耶穌受難節
+N	l1	農曆年初一
+N	l2	農曆年初二
+N	l3	農曆年初三
+N	labor	勞動節
+N	lantern	元宵節
+N	love	七夕
+N	mon	復活節星期一
+N	national	國慶日
+N	ny	元旦
+N	qing	清明節
+N	sar	香港特別行政區成立紀念日
+N	sat	耶穌受難節翌日
+N	xmas	聖誕節
+D	2026-01-01	off	ny	-	HKC+HKE
+D	2026-02-17	off	l1	-	HKC+HKE
+D	2026-02-18	off	l2	-	HKC+HKE
+D	2026-02-19	off	l3	-	HKC+HKE
+D	2026-03-03	trad	lantern	-	HKO2026
+D	2026-04-03	off	good	-	HKC+HKE
+D	2026-04-04	off	sat	-	HKC+HKE
+D	2026-04-06	sub	qing	2026-04-05	HKC+HKE
+D	2026-04-07	sub	mon	2026-04-06	HKC+HKE
+D	2026-05-01	off	labor	-	HKC+HKE
+D	2026-05-25	sub	buddha	2026-05-24	HKC+HKE
+D	2026-06-19	off	dragon	-	HKC+HKE
+D	2026-07-01	off	sar	-	HKC+HKE
+D	2026-08-19	trad	love	-	HKO2026
+D	2026-08-27	trad	ghost	-	HKO2026
+D	2026-09-26	off	after	-	HKC+HKE
+D	2026-10-01	off	national	-	HKC+HKE
+D	2026-10-18	trad	double	-	HKO2026
+D	2026-10-19	sub	double	2026-10-18	HKC+HKE
+D	2026-12-25	off	xmas	-	HKC+HKE
+D	2026-12-26	off	boxing	-	HKC+HKE

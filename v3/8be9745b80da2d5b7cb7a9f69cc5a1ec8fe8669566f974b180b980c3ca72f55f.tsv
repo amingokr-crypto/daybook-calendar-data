@@ -1,0 +1,25 @@
+DAY3	SG	2027	public
+S	SG7	https://www.mom.gov.sg/employment-practices/public-holidays
+S	SGB	https://www.mom.gov.sg/newsroom/press-releases/2026/0618-public-holidays-for-2027
+N	deep	Deepavali
+N	good	Good Friday
+N	haji	Hari Raya Haji
+N	labor	Labor Day
+N	national	National Day
+N	ny	New Year’s Day
+N	puasa	Hari Raya Puasa
+N	spring	Lunar New Year
+N	vesak	Vesak Day
+N	xmas	Christmas Day
+D	2027-01-01	off	ny	-	SGB+SG7
+D	2027-02-06	off	spring	-	SGB+SG7
+D	2027-02-07	off	spring	-	SGB+SG7
+D	2027-02-08	sub	spring	2027-02-07	SGB+SG7
+D	2027-03-10	off	puasa	-	SGB+SG7
+D	2027-03-26	off	good	-	SGB+SG7
+D	2027-05-01	off	labor	-	SGB+SG7
+D	2027-05-17	off	haji	-	SGB+SG7
+D	2027-05-20	off	vesak	-	SGB+SG7
+D	2027-08-09	off	national	-	SGB+SG7
+D	2027-10-28	off	deep	-	SGB+SG7
+D	2027-12-25	off	xmas	-	SGB+SG7

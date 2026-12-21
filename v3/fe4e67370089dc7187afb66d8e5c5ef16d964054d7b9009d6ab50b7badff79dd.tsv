@@ -1,0 +1,35 @@
+DAY3	JP	2027	public
+S	JP	https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
+N	adult	成人の日
+N	aged	敬老の日
+N	children	こどもの日
+N	culture	文化の日
+N	emperor	天皇誕生日
+N	found	建国記念の日
+N	green	みどりの日
+N	jconst	憲法記念日
+N	mount	山の日
+N	ny	元日
+N	sea	海の日
+N	showa	昭和の日
+N	sports	スポーツの日
+N	t17	秋分の日
+N	t5	春分の日
+N	thanks	勤労感謝の日
+D	2027-01-01	off	ny	-	JP
+D	2027-01-11	off	adult	-	JP
+D	2027-02-11	off	found	-	JP
+D	2027-02-23	off	emperor	-	JP
+D	2027-03-21	off	t5	-	JP
+D	2027-03-22	sub	t5	2027-03-21	JP
+D	2027-04-29	off	showa	-	JP
+D	2027-05-03	off	jconst	-	JP
+D	2027-05-04	off	green	-	JP
+D	2027-05-05	off	children	-	JP
+D	2027-07-19	off	sea	-	JP
+D	2027-08-11	off	mount	-	JP
+D	2027-09-20	off	aged	-	JP
+D	2027-09-23	off	t17	-	JP
+D	2027-10-11	off	sports	-	JP
+D	2027-11-03	off	culture	-	JP
+D	2027-11-23	off	thanks	-	JP
