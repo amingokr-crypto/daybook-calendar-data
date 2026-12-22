@@ -596,12 +596,16 @@
   "lastAttemptAt": "2026-12-22T07:00:23+00:00",
   "lastPublishedDataRevision": 20261222002407,
   "lastScheduledCheck": {
-    "collectorCommit": "9e8976887a86b76fa4240bd52de98ac757f06cd8",
+    "attempt": "1",
+    "collectorCommit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
+    "db3": 1797922823,
     "event": "schedule",
-    "lastSuccessfulCheckAt": "2026-12-21T22:13:57+00:00",
-    "revision": 20261216231041,
-    "runId": "50911683880",
-    "workflowCommit": "c484a7892c38d5fbf66fbff57d32a10dc42a4fb9"
+    "lastSuccessfulCheckAt": "2026-12-22T07:01:53+00:00",
+    "revision": 20261222002407,
+    "runId": "50995672614",
+    "status": 1797922823,
+    "verifiedAt": "2026-12-22T07:02:16+00:00",
+    "workflowCommit": "e2aff71d5bfd1a5dc359a43182edb3ca2bafbce0"
   },
   "lastSuccessfulCheckAt": "2026-12-22T07:01:53+00:00",
   "overdue": [],
