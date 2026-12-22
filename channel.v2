@@ -1,5 +1,5 @@
-KV2nJNR68SJ4utgP8p8dLfySmvPSeGmtAhuaTuutO/+1CYe1WIEYWHkcL5XlSoVm3OjTHcRrZsc9CQeLahV0sdAtAl0mFSHl/m0oY5KohEcNwE5ngg3FCOxCDZnqa0oGTw5mY+PKp7GtAPdr1Vh7AhL1pCC9tZ+49G1ATUiy7MaXFUz2CnkYxk0c6JBYL1vcGwjfWqPLMG/XQSGtpaKJvBGVdmn1H6pBBq3wHjGGWONDlpstIN1r/8OTW8hF8eQXU6dozize4wXI6GoITkZr2OSeM0pTibTJF9nG3aRPfUcM9lde1PEu/IAA2u6MZdj+DoWqErJPUP96mo8HE6OyjpnXCxKD82cgR8J3fF9YAC8wUSqLcmZk+1xsIZXAV5lKKEccgUGZYsKQox1pbLrRqIdjr62Qt+Uh7fjrHiZxpr0E9h/FeLHwnvJXpWFQD53Cw475orP5897t7wXvV70CLQT1EVKg5w/XzNbss7Gyb+AElFu0zJfr4Kl3PG8rdwNL
-DAS2	20261222002407	ac8bf619222142b5b7be6c114639ddd618dfd1937ba20f4a18be189ffabca558	https://raw.githubusercontent.com/amingokr-crypto/daybook-calendar-data/main/
+OF6H3/1snyN/lajUmAIc75A0Vmp7aSKopT2aAGjPHbCFak9Ay0yvzmo62JsgNZdoarSA7hxRoB371T320YNxwD2hvMlos26g7Yy4eFQGXeuVkzlvb0UjEM2VoBbdc8+ARdxRE4+/y2D6Rq37Sw+sa0wum0AJ16qTggcMigr4hYe9E8Y+qdBNeHT80pdjQBKE28FNAWZBVH791yNnjUJI8hFUcWw9kb0LJTMjFv2WSU4WNYvu9/g13+mPISc0L5qM6fyiYN9WEu2GSFmT4r94dOAOn1Cm3V79+lFrBAnSee2KoeHQsFTJlh/nacYYGH4jP8UpRp6Qqp3ftYDcciaVa5u3fuDoQUgwhqLQDsFp0uzDjQuuMOfATZ0xgzcfrLNZ78leyW+71IZeQ8TVwoiPjNfiWN5Sl4RiKejVBMXMBOu9pr7c6U9zftDlztV8+oFwiryF92LrYaWNZq7NjnOAFKyhdyyxwuPcqG4gjXYLJf/Dqyv4m00YQOUg5rRLUH0a
+DAS2	20261222070023	ac8bf619222142b5b7be6c114639ddd618dfd1937ba20f4a18be189ffabca558	https://raw.githubusercontent.com/amingokr-crypto/daybook-calendar-data/main/
 mlk	馬丁・路德・金恩博士誕辰	马丁·路德·金诞辰	Birthday of Martin Luther King, Jr.	キング牧師誕生日	마틴 루서 킹 주니어 탄생일	วันเกิดมาร์ติน ลูเธอร์ คิง จูเนียร์
 roc	中華民國開國紀念日	中华民国开国纪念日	Republic of China Founding Day	中華民国開国記念日	중화민국 건국기념일	วันสถาปนาสาธารณรัฐจีน
 status_CN2025	待覆核	待复核	Under review	確認中	검토 중	รอตรวจสอบ
@@ -8,6 +8,7 @@ status_HK2028	來源尚未列出	来源尚未列出	Not listed yet	掲載待ち	
 status_ID2028	來源尚未列出	来源尚未列出	Not listed yet	掲載待ち	아직 미게시	ยังไม่มีข้อมูลจากแหล่งที่มา
 status_JP2028	來源尚未列出	来源尚未列出	Not listed yet	掲載待ち	아직 미게시	ยังไม่มีข้อมูลจากแหล่งที่มา
 status_KR2025	待覆核	待复核	Under review	確認中	검토 중	รอตรวจสอบ
+status_KR2026	來源暫時失效	来源暂时失效	Source unavailable	取得不可	출처 연결 오류	เข้าถึงแหล่งข้อมูลไม่ได้
 status_KR2028	來源尚未列出	来源尚未列出	Not listed yet	掲載待ち	아직 미게시	ยังไม่มีข้อมูลจากแหล่งที่มา
 status_SG2028	來源尚未列出	来源尚未列出	Not listed yet	掲載待ち	아직 미게시	ยังไม่มีข้อมูลจากแหล่งที่มา
 status_TH2027	部分涵蓋	部分覆盖	Partial	一部のみ	일부 제공	บางส่วน
