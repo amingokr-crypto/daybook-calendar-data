@@ -97,6 +97,10 @@ jobs:
             key="$label-${BASH_REMATCH[3]}"
             if ! grep -Fxq "$key" "$RUNNER_TEMP/events-open" && jq -e --arg area "$label" --arg key "$key" '.areas[$area].status=="confirmed" or ((.coveredGaps//[])|index($key)!=null)' health.json >/dev/null; then
               gh issue close "$n" -R "$GITHUB_REPOSITORY" --comment "官方資料已重新核實，下載與簽章檢查通過。"
+            elif [[ "$key" == "$label-annual" ]] && jq -e --arg area "$label" --arg key "$key" '
+              .areas[$area].status=="pending" and (.eventIssues[$key]==null) and
+              ((.waitingRecovered//[])|index($key)!=null)' health.json >/dev/null; then
+              gh issue close "$n" -R "$GITHUB_REPOSITORY" --comment "官方來源已恢復連線，該年度尚未公布且尚未到檢查期限。未新增日期。"
             fi
           done < "$RUNNER_TEMP/owned"
       - name: Check remaining regional and publication gaps
