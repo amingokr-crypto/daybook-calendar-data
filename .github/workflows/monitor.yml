@@ -66,7 +66,42 @@ jobs:
           [[ "$hash" =~ ^[0-9a-f]{64}$ ]]
           curl -fsS --max-time 30 --retry 2 "$root/v3/$hash.tsv" -o "$RUNNER_TEMP/db3"
           echo "$hash  $RUNNER_TEMP/db3" | sha256sum -c -
-          jq -e '.confirmed>0 and (.persistent|length==0) and (.scheduledAlerts|length==0)' health.json >/dev/null
+          curl -fsS --max-time 25 --retry 2 "$root/channel.status" -o "$RUNNER_TEMP/events"
+          cmp "$RUNNER_TEMP/events" channel.status
+          test "$(wc -c < channel.status)" -le 65536
+          head -1 channel.status | base64 -d > "$RUNNER_TEMP/sig"
+          tail -n +2 channel.status | openssl dgst -sha256 -verify "$RUNNER_TEMP/key.der" -keyform DER -signature "$RUNNER_TEMP/sig"
+          awk -F '\t' -v now="$(date -u +%s)" -v rv="$(sed -n '2p' channel.v3 | cut -f2)" -v ref="$(sha256sum channel.v3 | cut -c1-64)" '
+            NR==2 { if (NF!=6 || $1!="STATUS1" || $2+0<=0 || $3>now+300 || $4<=now || $4-$3>1209600 || $5!=rv || $6!=ref) exit 1 }
+            NR>2 { if (NF!=9 || $1!="E" || $7!~/^(review|provisional|revoked)$/) exit 1 }
+            END { if(NR<2) exit 1 }' channel.status
+          jq -e '.confirmed>0' health.json >/dev/null
+      - name: Track each scheduled regional incident independently
+        if: github.event_name == 'schedule' && github.run_attempt == '1'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd data
+          gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 200 --json number,title,author --jq '.[] | select(.author.login=="app/github-actions" or .author.login=="github-actions[bot]") | [.number,.title] | @tsv' > "$RUNNER_TEMP/owned"
+          jq -r '.eventIssues // {} | keys[]' health.json > "$RUNNER_TEMP/events-open"
+          while read -r key; do
+            [[ "$key" =~ ^(TW|JP|KR|TH|CN|US|HK|SG|VN|ID)-[0-9]{4}-[A-Za-z0-9_-]{1,64}$ ]]
+            title="Calendar verification pending - $key"
+            if ! cut -f2 "$RUNNER_TEMP/owned" | grep -Fxq "$title"; then
+              gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --assignee "$GITHUB_REPOSITORY_OWNER" --body "官方資料尚待核實，已保留可信內容。https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            fi
+          done < "$RUNNER_TEMP/events-open"
+          while IFS=$'\t' read -r n title; do
+            [[ "$title" =~ ^Calendar\ verification\ pending\ -\ ((TW|JP|KR|TH|CN|US|HK|SG|VN|ID)-[0-9]{4})-([A-Za-z0-9_-]{1,64})$ ]] || continue
+            label="${BASH_REMATCH[1]}"
+            key="$label-${BASH_REMATCH[3]}"
+            if ! grep -Fxq "$key" "$RUNNER_TEMP/events-open" && jq -e --arg area "$label" --arg key "$key" '.areas[$area].status=="confirmed" or ((.coveredGaps//[])|index($key)!=null)' health.json >/dev/null; then
+              gh issue close "$n" -R "$GITHUB_REPOSITORY" --comment "官方資料已重新核實，下載與簽章檢查通過。"
+            fi
+          done < "$RUNNER_TEMP/owned"
+      - name: Check remaining regional and publication gaps
+        run: |
+          jq -e '(.persistent|length==0) and (.scheduledAlerts|length==0) and ((.overdue//[])|length==0)' data/health.json >/dev/null
       - name: Report an unresolved interruption
         if: failure()
         run: |
