@@ -1,0 +1,28 @@
+DAY3	VN	2027	gov
+S	ACT	https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm
+S	DEC	https://xaydungchinhsach.chinhphu.vn/de-xuat-2-phuong-an-nghi-tet-nguyen-dan-2027-tet-dinh-mui-11926080513033257.htm
+S	YEAR	https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm
+N	culture	Ngày Văn hóa Việt Nam
+N	hung	Giỗ Tổ Hùng Vương
+N	labor	Ngày Quốc tế Lao động
+N	national	Quốc khánh
+N	ny	Tết Dương lịch
+N	tet	Tết Nguyên đán
+N	tribute	Ngày Tổ quốc tri ân – Ngày Thương binh, liệt sĩ
+N	victory	Ngày Chiến thắng
+D	2027-01-01	off	ny	-	YEAR
+D	2027-02-04	off	tet	-	YEAR+DEC
+D	2027-02-05	off	tet	-	YEAR+DEC
+D	2027-02-06	off	tet	-	YEAR+DEC
+D	2027-02-07	off	tet	-	YEAR+DEC
+D	2027-02-08	off	tet	-	YEAR+DEC
+D	2027-02-09	sub	tet	2027-02-06	YEAR+DEC
+D	2027-02-10	sub	tet	2027-02-07	YEAR+DEC
+D	2027-04-16	off	hung	-	YEAR
+D	2027-04-30	off	victory	-	YEAR
+D	2027-05-01	off	labor	-	YEAR
+D	2027-05-03	sub	labor	2027-05-01	YEAR+DEC
+D	2027-07-27	off	tribute	-	ACT
+D	2027-09-02	off	national	-	YEAR+DEC
+D	2027-09-03	off	national	-	YEAR+DEC
+D	2027-11-24	off	culture	-	YEAR+ACT

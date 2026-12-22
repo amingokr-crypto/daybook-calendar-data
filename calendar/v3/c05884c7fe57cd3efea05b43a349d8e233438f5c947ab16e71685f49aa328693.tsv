@@ -1,0 +1,32 @@
+DAY3	VN	2026	gov
+S	APR26	https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm
+S	NAT26	https://xaydungchinhsach.chinhphu.vn/thong-bao-lich-nghi-le-quoc-khanh-2026-119260729092042494.htm
+S	NY26	https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-duong-lich-2026-119251225111725138.htm
+S	QH28	https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-28-2026-qh16-ve-phat-trien-van-hoa-viet-nam-119260508142130402.htm
+S	TET26	https://xaydungchinhsach.chinhphu.vn/de-xuat-phuong-an-nghi-tet-am-lich-nghi-le-quoc-khanh-nam-2026-119251002130522291.htm
+N	culture	Ngày Văn hóa Việt Nam
+N	hung	Giỗ Tổ Hùng Vương
+N	labor	Ngày Quốc tế Lao động
+N	national	Quốc khánh
+N	ny	Tết Dương lịch
+N	nyswap	Hoán đổi dịp Tết Dương lịch
+N	swap	Hoán đổi dịp Quốc khánh
+N	tet	Tết Nguyên đán
+N	victory	Ngày Chiến thắng
+D	2026-01-01	off	ny	-	NY26
+D	2026-01-02	exchange	nyswap	2026-01-10	NY26
+D	2026-01-10	work	nyswap	2026-01-02	NY26
+D	2026-02-16	off	tet	-	TET26
+D	2026-02-17	off	tet	-	TET26
+D	2026-02-18	off	tet	-	TET26
+D	2026-02-19	off	tet	-	TET26
+D	2026-02-20	off	tet	-	TET26
+D	2026-04-26	off	hung	-	APR26
+D	2026-04-27	sub	hung	2026-04-26	APR26
+D	2026-04-30	off	victory	-	APR26
+D	2026-05-01	off	labor	-	APR26
+D	2026-08-22	work	swap	2026-08-31	NAT26
+D	2026-08-31	exchange	swap	2026-08-22	NAT26
+D	2026-09-01	off	national	-	NAT26
+D	2026-09-02	off	national	-	NAT26
+D	2026-11-24	off	culture	-	QH28

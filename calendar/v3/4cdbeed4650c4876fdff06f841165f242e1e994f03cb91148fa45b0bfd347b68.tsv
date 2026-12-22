@@ -1,4 +1,4 @@
-DIC3	1797889763
+DIC3	1797899047
 T	AB	can	加拿大日	加拿大日	Canada Day	カナダの日	캐나다의 날	วันชาติแคนาดา	Ngày Canada	Hari Kanada
 T	AB	family	家庭日	家庭日	Family Day	家族の日	가족의 날	วันครอบครัว	Ngày Gia đình	Hari Keluarga
 T	AB	good	耶穌受難節	耶稣受难节	Good Friday	聖金曜日	성금요일	วันศุกร์ประเสริฐ	Thứ Sáu Tuần Thánh	Jumat Agung
@@ -221,9 +221,16 @@ T	US	thank	感恩節	感恩节	Thanksgiving	感謝祭	추수감사절	วัน�
 T	US	vet	退伍軍人節	退伍军人节	Veterans Day	退役軍人の日	재향군인의 날	วันทหารผ่านศึก	Ngày Cựu chiến binh	Hari Veteran
 T	US	wash	華盛頓誕辰	华盛顿诞辰	Washington’s Birthday	ワシントン誕生日	워싱턴 탄생일	วันเกิดวอชิงตัน	Sinh nhật Washington	Hari Lahir Washington
 T	US	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส	Giáng sinh	Natal
+T	VN	culture	越南文化日	越南文化日	Vietnamese Culture Day	ベトナム文化の日	베트남 문화의 날	วันวัฒนธรรมเวียดนาม	Ngày Văn hóa Việt Nam	Hari Kebudayaan Vietnam
+T	VN	hung	雄王祭祖日	雄王祭祖日	Hùng Kings' Commemoration Day	フン王祭	훙왕 기념일	วันรำลึกกษัตริย์หุ่ง	Giỗ Tổ Hùng Vương	Peringatan Raja Hùng
+T	VN	labor	國際勞動節	国际劳动节	International Workers’ Day	メーデー	근로자의 날	วันแรงงานสากล	Ngày Quốc tế Lao động	Hari Buruh Internasional
 T	VN	national	國慶日	国庆日	National Day	建国記念日	국경일	วันชาติ	Quốc khánh	Hari Nasional
+T	VN	ny	元旦	元旦	New Year's Day	元日	신정	วันขึ้นปีใหม่	Tết Dương lịch	Tahun Baru
+T	VN	nyswap	元旦調班	元旦调班	New Year schedule change	新年の振替	신정 근무 조정	สลับวันทำงานปีใหม่	Hoán đổi dịp Tết Dương lịch	Perubahan jadwal Tahun Baru
 T	VN	swap	國慶調班	国庆调班	National Day schedule change	建国記念日の振替	국경일 근무 조정	สลับวันทำงานวันชาติ	Hoán đổi dịp Quốc khánh	Perubahan jadwal Hari Nasional
 T	VN	tet	越南春節	越南春节	Tết	テト	뗏	วันเต๊ต	Tết Nguyên đán	Tết
+T	VN	tribute	越南傷兵烈士紀念日	越南伤兵烈士纪念日	War Invalids and Martyrs Day	傷病兵・烈士記念日	상이군인과 순국선열 기념일	วันรำลึกทหารผ่านศึกและผู้เสียสละ	Ngày Tổ quốc tri ân – Ngày Thương binh, liệt sĩ	Hari Peringatan Veteran Cacat dan Martir
+T	VN	victory	勝利日	胜利日	Victory Day	戦勝記念日	전승기념일	วันแห่งชัยชนะ	Ngày Chiến thắng	Hari Kemenangan
 T	WA	anz	澳紐軍團日	澳纽军团日	Anzac Day	アンザックの日	앤잭 데이	วันแอนแซก	Ngày ANZAC	Hari ANZAC
 T	WA	aus	澳洲日	澳洲日	Australia Day	オーストラリアの日	호주의 날	วันชาติออสเตรเลีย	Ngày Australia	Hari Australia
 T	WA	boxing	聖誕節後假日	圣诞节后假日	Boxing Day	ボクシングデー	박싱 데이	วันบ็อกซิงเดย์	Ngày sau Giáng sinh	Libur setelah Natal

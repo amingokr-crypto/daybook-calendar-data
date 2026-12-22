@@ -1,6 +1,5 @@
 DAY3	TH	2026	gov
-S	TH6	https://www.banhwa.go.th/index/add_file/25691118_DFS9zGu.pdf
-S	THX	https://www.thailand.go.th/issue-focus-detail/cabinet-declares-16-december-a-special-government-holiday-for-royal-cremation-ceremony?hl=en
+S	THCab26	https://www2.soc.go.th/wp-content/uploads/slider-assets/images/sync-e9694010168562.jpg
 N	asalha	วันอาสาฬหบูชา
 N	chakri	วันจักรี
 N	chula	วันปิยมหาราช
@@ -20,26 +19,26 @@ N	royal	วันหยุดพิเศษพระราชพิธีถว
 N	song	วันสงกรานต์
 N	special	วันหยุดพิเศษ
 N	vesak	วันวิสาขบูชา
-D	2026-01-01	off	ny	-	TH6
-D	2026-01-02	off	special	-	TH6
-D	2026-03-03	off	makha	-	TH6
-D	2026-04-06	off	chakri	-	TH6
-D	2026-04-13	off	song	-	TH6
-D	2026-04-14	off	song	-	TH6
-D	2026-04-15	off	song	-	TH6
-D	2026-05-04	off	crown	-	TH6
-D	2026-05-11	off	plough	-	TH6
-D	2026-05-31	off	vesak	-	TH6
-D	2026-06-01	sub	vesak	2026-05-31	TH6
-D	2026-06-03	off	queen	-	TH6
-D	2026-07-28	off	king	-	TH6
-D	2026-07-29	off	asalha	-	TH6
-D	2026-07-30	off	lent	-	TH6
-D	2026-08-12	off	mother	-	TH6
-D	2026-10-13	off	rama	-	TH6
-D	2026-10-23	off	chula	-	TH6
-D	2026-12-05	off	father	-	TH6
-D	2026-12-07	sub	father	2026-12-05	TH6
-D	2026-12-10	off	const	-	TH6
-D	2026-12-16	off	royal	-	THX
-D	2026-12-31	off	nye	-	TH6
+D	2026-01-01	off	ny	-	THCab26
+D	2026-01-02	off	special	-	THCab26
+D	2026-03-03	off	makha	-	THCab26
+D	2026-04-06	off	chakri	-	THCab26
+D	2026-04-13	off	song	-	THCab26
+D	2026-04-14	off	song	-	THCab26
+D	2026-04-15	off	song	-	THCab26
+D	2026-05-04	off	crown	-	THCab26
+D	2026-05-13	off	plough	-	THCab26
+D	2026-05-31	off	vesak	-	THCab26
+D	2026-06-01	sub	vesak	2026-05-31	THCab26
+D	2026-06-03	off	queen	-	THCab26
+D	2026-07-28	off	king	-	THCab26
+D	2026-07-29	off	asalha	-	THCab26
+D	2026-07-30	off	lent	-	THCab26
+D	2026-08-12	off	mother	-	THCab26
+D	2026-10-13	off	rama	-	THCab26
+D	2026-10-23	off	chula	-	THCab26
+D	2026-12-05	off	father	-	THCab26
+D	2026-12-07	sub	father	2026-12-05	THCab26
+D	2026-12-10	off	const	-	THCab26
+D	2026-12-16	off	royal	-	THCab26
+D	2026-12-31	off	nye	-	THCab26

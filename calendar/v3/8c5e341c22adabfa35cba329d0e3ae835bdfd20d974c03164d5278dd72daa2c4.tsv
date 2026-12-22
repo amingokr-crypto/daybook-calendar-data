@@ -1,0 +1,42 @@
+DAY3	TH	2027	gov
+S	THGov	https://ratchakitcha.soc.go.th/documents/17082311.pdf
+S	THMoon27	https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf
+S	THSub	https://www2.soc.go.th/faq/
+N	asalha	วันอาสาฬหบูชา
+N	chakri	วันจักรี
+N	chula	วันปิยมหาราช
+N	const	วันรัฐธรรมนูญ
+N	crown	วันฉัตรมงคล
+N	father	วันชาติและวันพ่อแห่งชาติ
+N	king	วันเฉลิมพระชนมพรรษาพระมหากษัตริย์
+N	lent	วันเข้าพรรษา
+N	makha	วันมาฆบูชา
+N	mother	วันแม่แห่งชาติ
+N	ny	วันขึ้นปีใหม่
+N	nye	วันสิ้นปี
+N	queen	วันเฉลิมพระชนมพรรษาพระราชินี
+N	rama	วันนวมินทรมหาราช
+N	song	วันสงกรานต์
+N	vesak	วันวิสาขบูชา
+D	2027-01-01	off	ny	-	THGov
+D	2027-02-21	off	makha	-	THGov+THMoon27
+D	2027-02-22	sub	makha	2027-02-21	THGov+THMoon27+THSub
+D	2027-04-06	off	chakri	-	THGov
+D	2027-04-13	off	song	-	THGov
+D	2027-04-14	off	song	-	THGov
+D	2027-04-15	off	song	-	THGov
+D	2027-05-04	off	crown	-	THGov
+D	2027-05-20	off	vesak	-	THGov+THMoon27
+D	2027-06-03	off	queen	-	THGov
+D	2027-07-18	off	asalha	-	THGov+THMoon27
+D	2027-07-19	off	lent	-	THGov+THMoon27
+D	2027-07-20	sub	asalha	2027-07-18	THGov+THMoon27+THSub
+D	2027-07-28	off	king	-	THGov
+D	2027-08-12	off	mother	-	THGov
+D	2027-10-13	off	rama	-	THGov
+D	2027-10-23	off	chula	-	THGov
+D	2027-10-25	sub	chula	2027-10-23	THGov+THSub
+D	2027-12-05	off	father	-	THGov
+D	2027-12-06	sub	father	2027-12-05	THGov+THSub
+D	2027-12-10	off	const	-	THGov
+D	2027-12-31	off	nye	-	THGov
