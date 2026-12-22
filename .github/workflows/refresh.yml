@@ -1,7 +1,7 @@
 name: Calendar refresh
 on:
   schedule:
-    - cron: '39 14 * * *'
+    - cron: '41 0 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,7 +26,7 @@ jobs:
           trap 'rm -f "$RUNNER_TEMP/ro"' EXIT
           echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/hosts"
           export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/ro -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/hosts"
-          pin='9b09bb8a6feb54a86dec7165d1f0830be939e427'
+          pin='142d6b208681c3d458a5228c8f7a86fa30bd5362'
           dst="$RUNNER_TEMP/collector"
           git init -q "$dst"
           git -C "$dst" fetch -q --no-tags --depth=1 git@github.com:amingokr-crypto/daybook-calendar-sync.git "$pin"
@@ -103,6 +103,10 @@ jobs:
           cd "$RUNNER_TEMP/collector"
           export PYTHONPATH="$RUNNER_TEMP/lib"
           /usr/bin/python3 consumer270.py ping "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/ping-status" 2>&1
+          if [[ "$ENABLE_EXTERNAL" == '1' ]]; then
+            grep -qx acknowledged "$RUNNER_TEMP/ping-status"
+            echo "Scheduled heartbeat acknowledged"
+          fi
       - name: Publish signed static mirror files on an isolated branch
         id: staged
         if: always() && !cancelled() && steps.cold.outcome == 'success'
@@ -162,3 +166,6 @@ jobs:
           cd "$RUNNER_TEMP/collector"
           export PYTHONPATH="$RUNNER_TEMP/lib"
           /usr/bin/python3 consumer270.py regional "$GITHUB_WORKSPACE/data" > "$RUNNER_TEMP/regions-status" 2>&1
+          grep -qx acknowledged "$RUNNER_TEMP/regions-status"
+          echo "Regional status acknowledged"
+          if [[ "$BACKUP_STATUS" != 'skipped' ]]; then echo "Mirror status acknowledged"; fi
