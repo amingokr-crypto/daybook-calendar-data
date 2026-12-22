@@ -1,20 +1,21 @@
 {
+  "annualOutages": [],
   "archivedFaults": {},
   "areas": {
     "CN-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "review-notice index",
       "sourceHashes": {
-        "https://sousuo.www.gov.cn/search-gov/data?q=2025%E5%B9%B4%E9%83%A8%E5%88%86%E8%8A%82%E5%81%87%E6%97%A5%E5%AE%89%E6%8E%92%E7%9A%84%E9%80%9A%E7%9F%A5&t=zhengce&page=1&p=10": "0f2c7f2e5f936c6d0c9007da17d73d4cb7798ccfc1dfa383ac750ae64d933fe9"
+        "https://sousuo.www.gov.cn/search-gov/data?q=2025%E5%B9%B4%E9%83%A8%E5%88%86%E8%8A%82%E5%81%87%E6%97%A5%E5%AE%89%E6%8E%92%E7%9A%84%E9%80%9A%E7%9F%A5&t=zhengce&page=1&p=10": "effa1f341d8378004e211329dc72bfe9c55d59983be9dd43d686517da80066a1"
       },
       "status": "review"
     },
     "CN-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm": "0b9d4b2b07360bc0915ff929709a738f1297abf3d11d3a606861faee7e9be535"
@@ -23,8 +24,8 @@
     },
     "CN-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.gov.cn/zhengce/content/202611/content_7085101.htm": "ab3c398d86bb5215ee49bb03b5f0d8bc14810d54b752e8a806608388564ec9dc"
@@ -37,19 +38,19 @@
         "original": "review-notice index"
       },
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "review-notice index",
       "sourceHashes": {
-        "https://sousuo.www.gov.cn/search-gov/data?q=2028%E5%B9%B4%E9%83%A8%E5%88%86%E8%8A%82%E5%81%87%E6%97%A5%E5%AE%89%E6%8E%92%E7%9A%84%E9%80%9A%E7%9F%A5&t=zhengce&page=1&p=10": "28c457cf5444b18f662b89a4fe8c306feba82358fefc9eda26be5b6392581322",
+        "https://sousuo.www.gov.cn/search-gov/data?q=2028%E5%B9%B4%E9%83%A8%E5%88%86%E8%8A%82%E5%81%87%E6%97%A5%E5%AE%89%E6%8E%92%E7%9A%84%E9%80%9A%E7%9F%A5&t=zhengce&page=1&p=10": "36b2fb5e10a4861a8e174a43f0f2fffb713d34ff7f892634743f9d5e8d78e2b8",
         "https://www.dxh.gov.cn/ZWGK/zc_zwgk/ZFWJ/TZGG/": "ede64b88192931494fc4dd0ce5124b25cc85e2ac45542210d1925c1444b95804"
       },
       "status": "pending"
     },
     "HK-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.1823.gov.hk/common/ical/en.ics": "412bcdf85deed95d221343e4edc4a12513f8ddd3c38520d112eaf3288e526979",
@@ -59,8 +60,8 @@
     },
     "HK-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.1823.gov.hk/common/ical/en.ics": "412bcdf85deed95d221343e4edc4a12513f8ddd3c38520d112eaf3288e526979",
@@ -70,8 +71,8 @@
     },
     "HK-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.1823.gov.hk/common/ical/en.ics": "412bcdf85deed95d221343e4edc4a12513f8ddd3c38520d112eaf3288e526979",
@@ -81,7 +82,7 @@
     },
     "HK-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
@@ -92,43 +93,43 @@
     },
     "ID-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
-        "https://jdih.kemnaker.go.id/peraturan/detail/2460/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-1-tahun-2024": "5e34153774d3870f9378618a4989e6d650d9878bcb6227bb38ca00d82ed1df5f",
+        "https://jdih.kemnaker.go.id/peraturan/detail/2460/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-1-tahun-2024": "3025c38bcfdbb2e0ef770a47271aa8fc8d29d81ffb9572b409af266926065cad",
         "https://jdih.kemnaker.go.id/sitemap.xml": "2f232b95a16ff4a92143d6113560734405c1234e4a9d014e3f2259f8153d4d90"
       },
       "status": "archive_unlisted"
     },
     "ID-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://jdih.kemnaker.go.id/asset/data_puu/2025kb002.pdf": "fead795bdcd98c384db2761a46d19ba643a80d8779fbb0040a938ba57896bd24",
         "https://jdih.kemnaker.go.id/sitemap.xml": "2f232b95a16ff4a92143d6113560734405c1234e4a9d014e3f2259f8153d4d90",
-        "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026": "e085c935ffc07e0075f7aa8998ea8956ade7c10ae7ecd457ed79adb33c917ed1"
+        "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026": "d396d74d6ecfd0722e191ba203122586dc87a6e95791ba16e20f574595701b81"
       },
       "status": "confirmed"
     },
     "ID-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://jdih.kemnaker.go.id/asset/data_puu/2026skb003.pdf": "a1ba243d5fa40ae4345bc5306075b5ed4208b77ce738b8278ef4b17571422cfe",
-        "https://jdih.kemnaker.go.id/peraturan/detail/3089/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-3-tahun-2026": "9d7ed4d3954798a5ec9d32f7f62f7d89126dc4bf0ef8f23d63feadff55f43f4a",
+        "https://jdih.kemnaker.go.id/peraturan/detail/3089/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-3-tahun-2026": "e5640c33edb4af64aa3c0e97dde9d89cb6d3f872990d3608ffe4ca1ed11d18e1",
         "https://jdih.kemnaker.go.id/sitemap.xml": "2f232b95a16ff4a92143d6113560734405c1234e4a9d014e3f2259f8153d4d90",
-        "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027": "aa0ebe68273f5221c38dadc405ed40884b1098b49f35ad991811816250b6473f"
+        "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027": "a6f14ea3e00e41d89c747c09a15f8f9c5c806330b6426138dd258ef767710c49"
       },
       "status": "confirmed"
     },
     "ID-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
@@ -138,7 +139,7 @@
     },
     "JP-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
@@ -148,8 +149,8 @@
     },
     "JP-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html": "565ed19991424566812ce202196adc2a5f7932d9e607940ce28df76456413e43"
@@ -158,8 +159,8 @@
     },
     "JP-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html": "565ed19991424566812ce202196adc2a5f7932d9e607940ce28df76456413e43"
@@ -168,7 +169,7 @@
     },
     "JP-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
@@ -178,7 +179,7 @@
     },
     "KR-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "review-archive",
       "sourceHashes": {
@@ -189,21 +190,21 @@
     },
     "KR-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://astro.kasi.re.kr/kor/life/post/almanac?year=2026": "22af2a4156fc0cd08e207b823a30056816c828d5c4ffc163a9cf67af04c3dcbc",
         "https://astro.kasi.re.kr/kor/life/post/calendarData?year=2026": "93cc268fda4a8abc43a9789ffcfdd380545fdee17c8c7ace0778a2f691d61a30",
-        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900257794": "d54449051ac4b447e27308ef8a5fb7846a310c536d4802b8ae418f773ed371ab",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900257794": "c38e90edfa76e4125af21410bf0e64a8a1c2b298f5ec705d75a52f28552b97e3",
         "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=285779": "9554383c6780320b4df9900dd1ee898ae181d0df0bc09d5f062d773eac1a24b5"
       },
       "status": "confirmed"
     },
     "KR-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://astro.kasi.re.kr/kor/life/post/almanac?year=2027": "435f406a46904ed10b2042c20a0d60bc1e5aef826e0d41493ed1d5ddf2142d6b",
@@ -213,7 +214,7 @@
     },
     "KR-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "review-preliminary",
       "sourceHashes": {
@@ -224,47 +225,47 @@
     },
     "SG-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       },
       "status": "confirmed"
     },
     "SG-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       },
       "status": "confirmed"
     },
     "SG-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       },
       "status": "confirmed"
     },
     "SG-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       },
       "status": "pending"
     },
     "TH-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {},
@@ -272,8 +273,8 @@
     },
     "TH-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www2.soc.go.th/wp-content/uploads/slider-assets/images/sync-e9694010168562.jpg": "ccdf8edc855cd308c434859c61edbf5c4c70918a268baef09b3d048ab51a728a"
@@ -291,76 +292,76 @@
         "special": "review"
       },
       "failureDays": 7,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
-        "https://datacenter.dmh.go.th/DTC/HolidayShow.aspx": "3f01515c54af0315bdca28f9eb7227bb18bef35c8a7017185a91faa5886b5005",
+        "https://datacenter.dmh.go.th/DTC/HolidayShow.aspx": "f1968ebf93d5c985eeef15f99a9fc0553a7c71114603b37f6abe2440c76996f6",
         "https://ratchakitcha.soc.go.th/documents/17082311.pdf": "5405b1efede41bbfab2b97f2419d6c799f6c441bd3579d377b4c48516289970f",
         "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf": "19b5c93fe48dc3611ed5c186df2725f216ac6a372cf64185c21e212e3bfac400",
-        "https://www2.soc.go.th/?home=1&soc_set_lang=th": "d55899726c3c2f77ef284e0ac17371eaa4140f5ca54560063fb60b066f94e274",
-        "https://www2.soc.go.th/faq/": "2c7c711c9b09591769728bea317c64fe0b3906196833a87e39f0c1d7934560bb",
+        "https://www2.soc.go.th/?home=1&soc_set_lang=th": "8347152a093b36e66ec7c2ef950f21c70d85429f926cb37cbb47410d539aba8b",
+        "https://www2.soc.go.th/faq/": "dea6d3378935e4b261b8a198d0d6e1c87da89655c0df443df65cbae865525d51",
         "https://www2.soc.go.th/wp-content/uploads/slider-assets/images/sync-e9694010168562.jpg": "ccdf8edc855cd308c434859c61edbf5c4c70918a268baef09b3d048ab51a728a"
       },
       "status": "partial"
     },
     "TH-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
-        "https://datacenter.dmh.go.th/DTC/HolidayShow.aspx": "b80a81f962c55ae095e22e89f2b6b658e4fbd08fd43b7acf0e0058ece340dc89"
+        "https://datacenter.dmh.go.th/DTC/HolidayShow.aspx": "19d5151c3d2b8bda39d55cb130947a55d8ab76bf156326824841f7f68f0e513c"
       },
       "status": "pending"
     },
     "TW-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202510/b84cb88a-803c-4621-a843-d637b2775615.csv&nfix=&name=114%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8(1141020%e6%9b%b4%e6%96%b0).csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
       },
       "status": "confirmed"
     },
     "TW-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202506/a52331bd-a189-466b-b0f0-cae3062bbf74.csv&nfix=&name=115%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv": "0edd80d368626eb73caa05b6c33400ec9d87691b46834d03936efb91e6a0f00d"
       },
       "status": "confirmed"
     },
     "TW-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202607/f538b1ff-ba60-4c63-9477-10db8e6612d1.csv&nfix=&name=116%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8_utf8bom.csv": "e30df188649bf5347db3ec43fa989af2cc8d93d793fbe5c9891601e6cce4acf3"
       },
       "status": "confirmed"
     },
     "TW-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430"
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15"
       },
       "status": "pending"
     },
     "US-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -369,8 +370,8 @@
     },
     "US-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -379,8 +380,8 @@
     },
     "US-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -389,8 +390,8 @@
     },
     "US-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -399,8 +400,8 @@
     },
     "US-2029": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -409,8 +410,8 @@
     },
     "US-2030": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -419,58 +420,58 @@
     },
     "VN-2025": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "review-source",
       "sourceHashes": {
         "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-30-4-1-5-va-nghi-quoc-khanh-2025-119250204221442901.htm": "7cfc4e97bb252414860dbd4f324dde30fe0bd484b31320721c8c1a83e97bea75",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nguyen-dan-at-ty-2025-119241127052424956.htm": "bbbc953a4b61963d5bc06a381528bfa18b3dd3e16938ce6ca6ae2a40e3cf5fdb",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202025": "577c31b507997b60c03c0accd033c5b7103e0501c90aa6d2f244f45db63d0c57",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202025": "00fc69266f8258f172a9e2a9c57958c3303a189c98e4bdc18dab431c882716d0",
-        "https://xaydungchinhsach.chinhphu.vn/trinh-phuong-an-nghi-tet-nguyen-dan-at-ty-2025-nghi-le-30-4-1-5-va-quoc-khanh-2025-119241023100624478.htm": "6e718f172aabb32777776d951645c506db8a476732fea8804e6e69a30a6f69dc"
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nguyen-dan-at-ty-2025-119241127052424956.htm": "b7803bfea28d05ae21757f2296b478c7fdde618adaaa9f5b9a9b559d9d7587ef",
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202025": "6941725f0d116d7d14f1d131c66186695aceb869cfe83b97ed8eed7b1db0c412",
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202025": "de1bad046df68b980ee3bedc02373513dbcdd10f0edd6d997771f8be818db705",
+        "https://xaydungchinhsach.chinhphu.vn/trinh-phuong-an-nghi-tet-nguyen-dan-at-ty-2025-nghi-le-30-4-1-5-va-quoc-khanh-2025-119241023100624478.htm": "afb910cc5b1f74fe812acd8dc724cfc30cdd0dd4a70432b061db1a286c65173d"
       },
       "status": "review"
     },
     "VN-2026": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
         "https://xaydungchinhsach.chinhphu.vn/de-xuat-phuong-an-nghi-tet-am-lich-nghi-le-quoc-khanh-nam-2026-119251002130522291.htm": "aa81e741994506687b9f87e5557ba749cc9c472afc5e66578866bd7b26c1a7c8",
         "https://xaydungchinhsach.chinhphu.vn/du-bao-thoi-tiet-dip-nghi-le-quoc-khanh-02-9-nam-2026-119260822164353361.htm": "ff44e497b126c8b503bdea81cd664961d0c30eb74513314a1c922d815d864983",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm": "e806290588baf496cf2ecf2aa9d1af035eea7228b885db7b3648a5bebc1ec13d",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-quoc-khanh-2-9-va-ngay-van-hoa-viet-nam-24-11-2026-119260504103718299.htm": "e7966b1166903362dfdc8cab81298f02b05a46e673b4c151ab5d46c6de1eaeeb",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-duong-lich-2026-119251225111725138.htm": "9772fd08cfb1b2773f35450df0f613405b49af38ccda20d75041b8bdcd19714f",
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm": "3bbe6db6a182981d827114a3798d3cf542864aa39c28f4337e487eb15320bab3",
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-quoc-khanh-2-9-va-ngay-van-hoa-viet-nam-24-11-2026-119260504103718299.htm": "f4e687a870abe85dd429ff002f87e9b48f74680b98ec29e7b69ef23e4d121632",
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-duong-lich-2026-119251225111725138.htm": "a8bb28d3cfb958dbd6460dd157b7c71d82a06b92eb90855f1a9e6ca026c0c141",
         "https://xaydungchinhsach.chinhphu.vn/thong-bao-lich-nghi-le-quoc-khanh-2026-119260729092042494.htm": "2593a13014baebac1004610b4ab51cddc7ef1a2051b10be160bb795246f96cba",
         "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202026": "33e441b87ed1fa3e3fe155b760d6a37b78f2084b393d03192eff5f71495d95dc",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202026": "f0312ee53d7bed9ddb192404867464bc9ee1edfdd4094ab60f50a8c1bef53b19",
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202026": "ffe9c890c2d877166daa48e88b0d32591c5347ac624f8e4a1c53400264c43197",
         "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-28-2026-qh16-ve-phat-trien-van-hoa-viet-nam-119260508142130402.htm": "6a2f3866cb47897d3947cabe46fcbc7bcf4e4bde66008dda4e40da7b7d585325"
       },
       "status": "confirmed"
     },
     "VN-2027": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
-      "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
+      "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
       "reason": "unchanged",
       "sourceHashes": {
-        "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm": "795a1900fb866aba105727cb33445692cd791054cd3cfa95584226ea100e06b7",
+        "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm": "cff9e40dea0e6407149c606957452fb16d119334b2b98720fdde584d699a39e0",
         "https://xaydungchinhsach.chinhphu.vn/de-xuat-2-phuong-an-nghi-tet-nguyen-dan-2027-tet-dinh-mui-11926080513033257.htm": "e42c4c229bbf4ee7cf4b4e7c134b5cd3a36256529a5dcbd3664a65e714176ed7",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm": "0f62b5cec6b5c979d5c6017fea1fa23e3d9ad27cc574efa35b1bccfe03d28177",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202027": "cb6b9e9328df947cd8f501f411ac1bff5f3602b7f6768f0beca89d03e50e6deb",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202027": "d04c5580c5348ff9f3ea3701b2310674470c7f14f414023a388f377b027e54bb"
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm": "2401bf8384edbdcf120425c9ae3714cf47e133bb388a16a5e306cc187a8f4935",
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202027": "42f275daaf9aa5df913511382519d8eb146be0255e6f70925739dba8932b4f82",
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202027": "d569504750d95c3e55c5877f758c4204e3a078b41d370556f08e66b64e135cad"
       },
       "status": "confirmed"
     },
     "VN-2028": {
       "failureDays": 0,
-      "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+      "lastAttemptAt": "2026-12-22T04:29:47+00:00",
       "lastSuccessfulCheckAt": null,
       "reason": "not-published",
       "sourceHashes": {
         "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202028": "71fc03f24d9090d20bedaca56b186ce684bddcb6f710f104bf9a533bc5e64678",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202028": "ad200b114972f7405618e8e8ca26090b2803ac33711b5e3448def84700d16738"
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202028": "bc341a2b84ac3e507eaf14d55a12058796366bccd11d7fccd07d5a1f5753aa89"
       },
       "status": "pending"
     }
@@ -542,7 +543,7 @@
     }
   },
   "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-  "collectorCommit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+  "collectorCommit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
   "confirmed": 27,
   "coveredGaps": [],
   "date": "2026-12-22",
@@ -571,7 +572,7 @@
   },
   "eventIssues": {},
   "eventTransitions": [],
-  "lastAttemptAt": "2026-12-22T03:11:59+00:00",
+  "lastAttemptAt": "2026-12-22T04:29:47+00:00",
   "lastPublishedDataRevision": 20261222002407,
   "lastScheduledCheck": {
     "collectorCommit": "9e8976887a86b76fa4240bd52de98ac757f06cd8",
@@ -581,7 +582,7 @@
     "runId": "50911683880",
     "workflowCommit": "c484a7892c38d5fbf66fbff57d32a10dc42a4fb9"
   },
-  "lastSuccessfulCheckAt": "2026-12-22T03:12:49+00:00",
+  "lastSuccessfulCheckAt": "2026-12-22T04:30:28+00:00",
   "overdue": [],
   "pending": [
     "CN-2028",
@@ -636,11 +637,11 @@
   "proofs": {
     "CN-2026": {
       "bytes": 2828,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "CN",
       "sha256": "85930151fdd37b6e0aaad7d505c06913bb85a548ec3b90d8cee9c63500f3f556",
       "sourceHashes": {
@@ -649,11 +650,11 @@
     },
     "CN-2027": {
       "bytes": 2669,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "CN",
       "sha256": "f67aae6299637f6f0a80cb39f3e26157c406a29020fff525d77399dd39f36218",
       "sourceHashes": {
@@ -662,11 +663,11 @@
     },
     "HK-2025": {
       "bytes": 3409,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "HK",
       "sha256": "bec9fbe13613b5e5c5095b394e8fadd0baebd00c8a31931971fc88d43e2636e0",
       "sourceHashes": {
@@ -676,11 +677,11 @@
     },
     "HK-2026": {
       "bytes": 3445,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "HK",
       "sha256": "1da0fda170adffd14b000e1187fdfb8d62f37f2307e9acd09095fc9f8668a206",
       "sourceHashes": {
@@ -690,11 +691,11 @@
     },
     "HK-2027": {
       "bytes": 3418,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "HK",
       "sha256": "d719ed8fc32f2d2a0b0dc71894112bb7836f639293e6376e212dc1b9590e965b",
       "sourceHashes": {
@@ -704,11 +705,11 @@
     },
     "JP-2026": {
       "bytes": 2626,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "JP",
       "sha256": "640d32ded93f11db56c224d87d862a66753594e206955345bcdd6a069c13b030",
       "sourceHashes": {
@@ -717,11 +718,11 @@
     },
     "JP-2027": {
       "bytes": 2378,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "JP",
       "sha256": "a1a0732b51c2161f7fc414cfa208f64c7bc352a8ee0c5827a6edef99b8fd5ffe",
       "sourceHashes": {
@@ -730,27 +731,27 @@
     },
     "KR-2026": {
       "bytes": 2700,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "KR",
       "sha256": "c70fd500d072afeeff3b9e1862ac5c2fe774a8e70c8cfb617f306df590be7d94",
       "sourceHashes": {
         "https://astro.kasi.re.kr/kor/life/post/almanac?year=2026": "22af2a4156fc0cd08e207b823a30056816c828d5c4ffc163a9cf67af04c3dcbc",
         "https://astro.kasi.re.kr/kor/life/post/calendarData?year=2026": "93cc268fda4a8abc43a9789ffcfdd380545fdee17c8c7ace0778a2f691d61a30",
-        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900257794": "d54449051ac4b447e27308ef8a5fb7846a310c536d4802b8ae418f773ed371ab",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900257794": "c38e90edfa76e4125af21410bf0e64a8a1c2b298f5ec705d75a52f28552b97e3",
         "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=285779": "9554383c6780320b4df9900dd1ee898ae181d0df0bc09d5f062d773eac1a24b5"
       }
     },
     "KR-2027": {
       "bytes": 2472,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "KR",
       "sha256": "7a7a93fe6bfe290d22f46fa2e7ac7ee6d827a24401d1c31f279a43bd0866e69b",
       "sourceHashes": {
@@ -760,50 +761,50 @@
     },
     "SG-2025": {
       "bytes": 1555,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "SG",
       "sha256": "202642f3d844d6799fa4f3bd8c32c3724fdb48efce13c4b4e79d341d81c344c5",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       }
     },
     "SG-2026": {
       "bytes": 1667,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "SG",
       "sha256": "b254299c95c0004b5c1b0842b3d7985be8ec4ce12467a67ae2326759661faaf1",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       }
     },
     "SG-2027": {
       "bytes": 1597,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "SG",
       "sha256": "79b987f8ac4f445c974a7a1af57c6b1af60f993cdf13d66fac101bd5097cf6ce",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       }
     },
     "TH-2026": {
       "bytes": 3480,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "TH",
       "sha256": "1c19ad70ef9f21f4d2b659da0f61ca09df4baf2721b96c900832af76c943dd5b",
       "sourceHashes": {
@@ -812,71 +813,71 @@
     },
     "TH-2027": {
       "bytes": 3107,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "partial",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "TH",
       "sha256": "712c398d23d915b53576039380ecdd2e23c153a0e6d8892b87643d33ec2a1ebd",
       "sourceHashes": {
-        "https://datacenter.dmh.go.th/DTC/HolidayShow.aspx": "3f01515c54af0315bdca28f9eb7227bb18bef35c8a7017185a91faa5886b5005",
+        "https://datacenter.dmh.go.th/DTC/HolidayShow.aspx": "f1968ebf93d5c985eeef15f99a9fc0553a7c71114603b37f6abe2440c76996f6",
         "https://ratchakitcha.soc.go.th/documents/17082311.pdf": "5405b1efede41bbfab2b97f2419d6c799f6c441bd3579d377b4c48516289970f",
         "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf": "19b5c93fe48dc3611ed5c186df2725f216ac6a372cf64185c21e212e3bfac400",
-        "https://www2.soc.go.th/?home=1&soc_set_lang=th": "d55899726c3c2f77ef284e0ac17371eaa4140f5ca54560063fb60b066f94e274",
-        "https://www2.soc.go.th/faq/": "2c7c711c9b09591769728bea317c64fe0b3906196833a87e39f0c1d7934560bb",
+        "https://www2.soc.go.th/?home=1&soc_set_lang=th": "8347152a093b36e66ec7c2ef950f21c70d85429f926cb37cbb47410d539aba8b",
+        "https://www2.soc.go.th/faq/": "dea6d3378935e4b261b8a198d0d6e1c87da89655c0df443df65cbae865525d51",
         "https://www2.soc.go.th/wp-content/uploads/slider-assets/images/sync-e9694010168562.jpg": "ccdf8edc855cd308c434859c61edbf5c4c70918a268baef09b3d048ab51a728a"
       }
     },
     "TW-2025": {
       "bytes": 3234,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "TW",
       "sha256": "c87bcfd45c06053bece82457281ddf84a8c571112eaa7c63b34176b878db4db4",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202510/b84cb88a-803c-4621-a843-d637b2775615.csv&nfix=&name=114%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8(1141020%e6%9b%b4%e6%96%b0).csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
       }
     },
     "TW-2026": {
       "bytes": 3285,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "TW",
       "sha256": "5cdd244fe55f42cf3137b11aba2f3b54e9f42bd62fafb75198596ccd0577e0a1",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202506/a52331bd-a189-466b-b0f0-cae3062bbf74.csv&nfix=&name=115%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv": "0edd80d368626eb73caa05b6c33400ec9d87691b46834d03936efb91e6a0f00d"
       }
     },
     "TW-2027": {
       "bytes": 3366,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "TW",
       "sha256": "04c077bbb406b26733ab25ecffe346e06cd55b56d33c287a0d32e01feeb0183e",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202607/f538b1ff-ba60-4c63-9477-10db8e6612d1.csv&nfix=&name=116%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8_utf8bom.csv": "e30df188649bf5347db3ec43fa989af2cc8d93d793fbe5c9891601e6cce4acf3"
       }
     },
     "US-2025": {
       "bytes": 1807,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "US",
       "sha256": "4fb453f223f94fa58c66278be5ffa4adaafbef142b6770024316bf6aa5bb8e6f",
       "sourceHashes": {
@@ -885,11 +886,11 @@
     },
     "US-2026": {
       "bytes": 1843,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "US",
       "sha256": "ee0831655c4340e08c0f0ba6ebd4716d3acaf4b6086ac949a68fd8edaad06b1e",
       "sourceHashes": {
@@ -898,11 +899,11 @@
     },
     "US-2027": {
       "bytes": 1951,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "US",
       "sha256": "ec4f6a38c598a0621c3ffd49fc3b7573ab61ffe42c983849ea5c5d7d2b1b5df1",
       "sourceHashes": {
@@ -911,11 +912,11 @@
     },
     "US-2028": {
       "bytes": 1853,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "US",
       "sha256": "5977186a330d5a23d20d7b87fc31ed5779c45226f825fdbf3147591a8c80f29f",
       "sourceHashes": {
@@ -924,11 +925,11 @@
     },
     "US-2029": {
       "bytes": 1843,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "US",
       "sha256": "8060471f3f5fd32c8e031fe6dcc01d98ba6c0c804b841ff4769414bd380074f4",
       "sourceHashes": {
@@ -937,11 +938,11 @@
     },
     "US-2030": {
       "bytes": 1807,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
       "collector": "8ddc57d57209cb45a9246390d5b6bf5d8eef544a11989e2dedf8933ecbf08816",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "scope": "US",
       "sha256": "d4f5d471645f0b3affb0cc6a66ad7b3fb2d461cde86775b8ba70911413e745b6",
       "sourceHashes": {
@@ -952,10 +953,10 @@
   "proofsV3": {
     "CN-2026": {
       "bytes": 1763,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "47ac88b7185616cd587598c5b5f800e295cd16e1b6330e21661624b1a35f79d3",
       "sourceHashes": {
         "https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm": "0b9d4b2b07360bc0915ff929709a738f1297abf3d11d3a606861faee7e9be535"
@@ -963,10 +964,10 @@
     },
     "CN-2027": {
       "bytes": 1604,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "001eee82b100b9780c0bab48df821e714aaea1a8a7fe64680bc1db0f26211f4f",
       "sourceHashes": {
         "https://www.gov.cn/zhengce/content/202611/content_7085101.htm": "ab3c398d86bb5215ee49bb03b5f0d8bc14810d54b752e8a806608388564ec9dc"
@@ -974,10 +975,10 @@
     },
     "HK-2025": {
       "bytes": 1304,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "36148485d07de91ea38f07bb7132fbadd3dd963640e29b9a91749defe6baa672",
       "sourceHashes": {
         "https://www.1823.gov.hk/common/ical/en.ics": "412bcdf85deed95d221343e4edc4a12513f8ddd3c38520d112eaf3288e526979",
@@ -986,10 +987,10 @@
     },
     "HK-2026": {
       "bytes": 1340,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "2beaca021ce4e33ab959bc6abe412d1d30812291277c93ce6790bed7e7922baa",
       "sourceHashes": {
         "https://www.1823.gov.hk/common/ical/en.ics": "412bcdf85deed95d221343e4edc4a12513f8ddd3c38520d112eaf3288e526979",
@@ -998,10 +999,10 @@
     },
     "HK-2027": {
       "bytes": 1313,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "1be974b55dc60c8a80a2773d8d0a61f640610af6d9ffce6d6645e844a556ab95",
       "sourceHashes": {
         "https://www.1823.gov.hk/common/ical/en.ics": "412bcdf85deed95d221343e4edc4a12513f8ddd3c38520d112eaf3288e526979",
@@ -1010,37 +1011,37 @@
     },
     "ID-2026": {
       "bytes": 1470,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "d1bc4fb76b40dd4137d96362839a60b1263b034b0a590285c32a6dedd9b75fa6",
       "sourceHashes": {
         "https://jdih.kemnaker.go.id/asset/data_puu/2025kb002.pdf": "fead795bdcd98c384db2761a46d19ba643a80d8779fbb0040a938ba57896bd24",
         "https://jdih.kemnaker.go.id/sitemap.xml": "2f232b95a16ff4a92143d6113560734405c1234e4a9d014e3f2259f8153d4d90",
-        "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026": "e085c935ffc07e0075f7aa8998ea8956ade7c10ae7ecd457ed79adb33c917ed1"
+        "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026": "d396d74d6ecfd0722e191ba203122586dc87a6e95791ba16e20f574595701b81"
       }
     },
     "ID-2027": {
       "bytes": 1820,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "68f9aecb8ecbe8591b26217e9fdb0acf6c1a206f4f939b75f96fafd62281a9a3",
       "sourceHashes": {
         "https://jdih.kemnaker.go.id/asset/data_puu/2026skb003.pdf": "a1ba243d5fa40ae4345bc5306075b5ed4208b77ce738b8278ef4b17571422cfe",
-        "https://jdih.kemnaker.go.id/peraturan/detail/3089/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-3-tahun-2026": "9d7ed4d3954798a5ec9d32f7f62f7d89126dc4bf0ef8f23d63feadff55f43f4a",
+        "https://jdih.kemnaker.go.id/peraturan/detail/3089/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-3-tahun-2026": "e5640c33edb4af64aa3c0e97dde9d89cb6d3f872990d3608ffe4ca1ed11d18e1",
         "https://jdih.kemnaker.go.id/sitemap.xml": "2f232b95a16ff4a92143d6113560734405c1234e4a9d014e3f2259f8153d4d90",
-        "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027": "aa0ebe68273f5221c38dadc405ed40884b1098b49f35ad991811816250b6473f"
+        "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027": "a6f14ea3e00e41d89c747c09a15f8f9c5c806330b6426138dd258ef767710c49"
       }
     },
     "JP-2026": {
       "bytes": 982,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "8b7c469db4178afc2193587065764fe0c2fb1e98df7984eb3b9ea1ecf83d2526",
       "sourceHashes": {
         "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html": "565ed19991424566812ce202196adc2a5f7932d9e607940ce28df76456413e43"
@@ -1048,10 +1049,10 @@
     },
     "JP-2027": {
       "bytes": 912,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "fe4e67370089dc7187afb66d8e5c5ef16d964054d7b9009d6ab50b7badff79dd",
       "sourceHashes": {
         "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html": "565ed19991424566812ce202196adc2a5f7932d9e607940ce28df76456413e43"
@@ -1059,24 +1060,24 @@
     },
     "KR-2026": {
       "bytes": 1412,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "3c4ea9190dc16c905533b53278a5fa979d91935316fe30110ff6761089c1970b",
       "sourceHashes": {
         "https://astro.kasi.re.kr/kor/life/post/almanac?year=2026": "22af2a4156fc0cd08e207b823a30056816c828d5c4ffc163a9cf67af04c3dcbc",
         "https://astro.kasi.re.kr/kor/life/post/calendarData?year=2026": "93cc268fda4a8abc43a9789ffcfdd380545fdee17c8c7ace0778a2f691d61a30",
-        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900257794": "d54449051ac4b447e27308ef8a5fb7846a310c536d4802b8ae418f773ed371ab",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900257794": "c38e90edfa76e4125af21410bf0e64a8a1c2b298f5ec705d75a52f28552b97e3",
         "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=285779": "9554383c6780320b4df9900dd1ee898ae181d0df0bc09d5f062d773eac1a24b5"
       }
     },
     "KR-2027": {
       "bytes": 1312,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "3dd794fdc6794ce8dd3ec6ff7311208788d0244598ef97168effbd24e0245b46",
       "sourceHashes": {
         "https://astro.kasi.re.kr/kor/life/post/almanac?year=2027": "435f406a46904ed10b2042c20a0d60bc1e5aef826e0d41493ed1d5ddf2142d6b",
@@ -1085,43 +1086,43 @@
     },
     "SG-2025": {
       "bytes": 659,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "74eb2c84e915bd87f672a615aa029b25a7cf003ba2ecf037020689cc5834f34d",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       }
     },
     "SG-2026": {
       "bytes": 857,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "55f08203f6a847cedae3685593a743aaaa35db17f425ab8a6849f02bef05213c",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       }
     },
     "SG-2027": {
       "bytes": 787,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "8be9745b80da2d5b7cb7a9f69cc5a1ec8fe8669566f974b180b980c3ca72f55f",
       "sourceHashes": {
-        "https://www.mom.gov.sg/employment-practices/public-holidays": "234da72de1bece673934336dd719fb59db0d7b6e43f702414e05bbf1c393a33f"
+        "https://www.mom.gov.sg/employment-practices/public-holidays": "faadf645b0e6c3f78ef26cd066be7529d3be357bc44ebba44b0267ceb91e4ca6"
       }
     },
     "TH-2026": {
       "bytes": 1942,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "fdad7ef7f22341ceed359d992b40731ea5b79d6e321926b588982c02cd95694f",
       "sourceHashes": {
         "https://www2.soc.go.th/wp-content/uploads/slider-assets/images/sync-e9694010168562.jpg": "ccdf8edc855cd308c434859c61edbf5c4c70918a268baef09b3d048ab51a728a"
@@ -1129,62 +1130,62 @@
     },
     "TH-2027": {
       "bytes": 1857,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "partial",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "8c5e341c22adabfa35cba329d0e3ae835bdfd20d974c03164d5278dd72daa2c4",
       "sourceHashes": {
-        "https://datacenter.dmh.go.th/DTC/HolidayShow.aspx": "3f01515c54af0315bdca28f9eb7227bb18bef35c8a7017185a91faa5886b5005",
+        "https://datacenter.dmh.go.th/DTC/HolidayShow.aspx": "f1968ebf93d5c985eeef15f99a9fc0553a7c71114603b37f6abe2440c76996f6",
         "https://ratchakitcha.soc.go.th/documents/17082311.pdf": "5405b1efede41bbfab2b97f2419d6c799f6c441bd3579d377b4c48516289970f",
         "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf": "19b5c93fe48dc3611ed5c186df2725f216ac6a372cf64185c21e212e3bfac400",
-        "https://www2.soc.go.th/?home=1&soc_set_lang=th": "d55899726c3c2f77ef284e0ac17371eaa4140f5ca54560063fb60b066f94e274",
-        "https://www2.soc.go.th/faq/": "2c7c711c9b09591769728bea317c64fe0b3906196833a87e39f0c1d7934560bb",
+        "https://www2.soc.go.th/?home=1&soc_set_lang=th": "8347152a093b36e66ec7c2ef950f21c70d85429f926cb37cbb47410d539aba8b",
+        "https://www2.soc.go.th/faq/": "dea6d3378935e4b261b8a198d0d6e1c87da89655c0df443df65cbae865525d51",
         "https://www2.soc.go.th/wp-content/uploads/slider-assets/images/sync-e9694010168562.jpg": "ccdf8edc855cd308c434859c61edbf5c4c70918a268baef09b3d048ab51a728a"
       }
     },
     "TW-2025": {
       "bytes": 1315,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "2c3a6668e65767caa9431866d4ce6f7431ae116f7b620083659aeec90d26d6ff",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202510/b84cb88a-803c-4621-a843-d637b2775615.csv&nfix=&name=114%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8(1141020%e6%9b%b4%e6%96%b0).csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
       }
     },
     "TW-2026": {
       "bytes": 1387,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "987af357194e80e4511c5a207926e497cd1d4b952fac85017ef288dc8185c3f7",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202506/a52331bd-a189-466b-b0f0-cae3062bbf74.csv&nfix=&name=115%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv": "0edd80d368626eb73caa05b6c33400ec9d87691b46834d03936efb91e6a0f00d"
       }
     },
     "TW-2027": {
       "bytes": 1468,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "05e2ae91ad8feff6ca8cc3a3a9586b59880bc71680db8fc68885577614a0af87",
       "sourceHashes": {
-        "https://data.gov.tw/dataset/14718": "e04513b86d8de744af8ff95fa96e843bbff3be1dfc67a60ea3f414ea0d8fd430",
+        "https://data.gov.tw/dataset/14718": "9697b6a964a04e07cbae4ba8bd8454d0cb466a6272dad7e83bfad98bb9ba4d15",
         "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202607/f538b1ff-ba60-4c63-9477-10db8e6612d1.csv&nfix=&name=116%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8_utf8bom.csv": "e30df188649bf5347db3ec43fa989af2cc8d93d793fbe5c9891601e6cce4acf3"
       }
     },
     "US-2025": {
       "bytes": 641,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "ad78894d44398ab54da2c9c8df53e33e24e36c84e9831ec3a4cb5f71141f6fa0",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -1192,10 +1193,10 @@
     },
     "US-2026": {
       "bytes": 677,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "c42da8053d06a1c7fc8742a6c1a5d44988bebd2367fe9d5631c1628b3a743162",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -1203,10 +1204,10 @@
     },
     "US-2027": {
       "bytes": 785,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "cc2d7fea492b3aa67b6ec4dea43dae89ba19b01024a1e3a888318ffbde2a8c50",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -1214,10 +1215,10 @@
     },
     "US-2028": {
       "bytes": 687,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "6c998927d3a1ede5628ba9e4eded7ee26b121964190f2061c8dfe87b94050ee1",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -1225,10 +1226,10 @@
     },
     "US-2029": {
       "bytes": 677,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "308208c45105913c9735caf6905dfd3acf03b56a12243860d6c752c996f1c737",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -1236,10 +1237,10 @@
     },
     "US-2030": {
       "bytes": 641,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "97f6d0ad390a8ec01cc27295080594839c4d5ee8a7cbbe5dfaf3d404d968ac89",
       "sourceHashes": {
         "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/": "d1b08173e028983252e3cb0c09154b1236767448606b99cb62da01e987ec01b0"
@@ -1247,36 +1248,36 @@
     },
     "VN-2026": {
       "bytes": 1498,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "c05884c7fe57cd3efea05b43a349d8e233438f5c947ab16e71685f49aa328693",
       "sourceHashes": {
         "https://xaydungchinhsach.chinhphu.vn/de-xuat-phuong-an-nghi-tet-am-lich-nghi-le-quoc-khanh-nam-2026-119251002130522291.htm": "aa81e741994506687b9f87e5557ba749cc9c472afc5e66578866bd7b26c1a7c8",
         "https://xaydungchinhsach.chinhphu.vn/du-bao-thoi-tiet-dip-nghi-le-quoc-khanh-02-9-nam-2026-119260822164353361.htm": "ff44e497b126c8b503bdea81cd664961d0c30eb74513314a1c922d815d864983",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm": "e806290588baf496cf2ecf2aa9d1af035eea7228b885db7b3648a5bebc1ec13d",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-quoc-khanh-2-9-va-ngay-van-hoa-viet-nam-24-11-2026-119260504103718299.htm": "e7966b1166903362dfdc8cab81298f02b05a46e673b4c151ab5d46c6de1eaeeb",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-duong-lich-2026-119251225111725138.htm": "9772fd08cfb1b2773f35450df0f613405b49af38ccda20d75041b8bdcd19714f",
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm": "3bbe6db6a182981d827114a3798d3cf542864aa39c28f4337e487eb15320bab3",
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-quoc-khanh-2-9-va-ngay-van-hoa-viet-nam-24-11-2026-119260504103718299.htm": "f4e687a870abe85dd429ff002f87e9b48f74680b98ec29e7b69ef23e4d121632",
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-duong-lich-2026-119251225111725138.htm": "a8bb28d3cfb958dbd6460dd157b7c71d82a06b92eb90855f1a9e6ca026c0c141",
         "https://xaydungchinhsach.chinhphu.vn/thong-bao-lich-nghi-le-quoc-khanh-2026-119260729092042494.htm": "2593a13014baebac1004610b4ab51cddc7ef1a2051b10be160bb795246f96cba",
         "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202026": "33e441b87ed1fa3e3fe155b760d6a37b78f2084b393d03192eff5f71495d95dc",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202026": "f0312ee53d7bed9ddb192404867464bc9ee1edfdd4094ab60f50a8c1bef53b19",
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202026": "ffe9c890c2d877166daa48e88b0d32591c5347ac624f8e4a1c53400264c43197",
         "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-28-2026-qh16-ve-phat-trien-van-hoa-viet-nam-119260508142130402.htm": "6a2f3866cb47897d3947cabe46fcbc7bcf4e4bde66008dda4e40da7b7d585325"
       }
     },
     "VN-2027": {
       "bytes": 1179,
-      "checkedAt": "2026-12-22T03:12:49+00:00",
-      "commit": "7212dda78b81b95dbdc61e158bbbe56d62d820d3",
+      "checkedAt": "2026-12-22T04:30:28+00:00",
+      "commit": "2aeb263f7803f58b72250369776fd0b330cbd41c",
       "coverage": "listed",
-      "run": "50960850804",
+      "run": "50972445117",
       "sha256": "cb9a0235c78abbe4af95f514426f3a73188c0d155ffdb5a36c1574f64995e794",
       "sourceHashes": {
-        "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm": "795a1900fb866aba105727cb33445692cd791054cd3cfa95584226ea100e06b7",
+        "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm": "cff9e40dea0e6407149c606957452fb16d119334b2b98720fdde584d699a39e0",
         "https://xaydungchinhsach.chinhphu.vn/de-xuat-2-phuong-an-nghi-tet-nguyen-dan-2027-tet-dinh-mui-11926080513033257.htm": "e42c4c229bbf4ee7cf4b4e7c134b5cd3a36256529a5dcbd3664a65e714176ed7",
-        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm": "0f62b5cec6b5c979d5c6017fea1fa23e3d9ad27cc574efa35b1bccfe03d28177",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202027": "cb6b9e9328df947cd8f501f411ac1bff5f3602b7f6768f0beca89d03e50e6deb",
-        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202027": "d04c5580c5348ff9f3ea3701b2310674470c7f14f414023a388f377b027e54bb"
+        "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm": "2401bf8384edbdcf120425c9ae3714cf47e133bb388a16a5e306cc187a8f4935",
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=Qu%E1%BB%91c%20kh%C3%A1nh%202027": "42f275daaf9aa5df913511382519d8eb146be0255e6f70925739dba8932b4f82",
+        "https://xaydungchinhsach.chinhphu.vn/tim-kiem.htm?keywords=ngh%E1%BB%89%20T%E1%BA%BFt%202027": "d569504750d95c3e55c5877f758c4204e3a078b41d370556f08e66b64e135cad"
       }
     }
   },
@@ -1287,7 +1288,7 @@
     "VN-2025"
   ],
   "revision": 20261222002407,
-  "runId": "50960850804",
+  "runId": "50972445117",
   "scheduledAlerts": [],
   "scheduledFaults": {
     "KR-2026": [
@@ -1306,5 +1307,6 @@
       "2026-12-21"
     ]
   },
-  "workflowCommit": "500b86aa96abe70dd65e21527268948d5dc29491"
+  "waitingRecovered": [],
+  "workflowCommit": "dfb5349858560663e0a4a69019fc7d4bc3eb087e"
 }
