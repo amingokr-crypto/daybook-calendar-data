@@ -1,0 +1,44 @@
+DAY3	TH	2026	gov
+S	THCab26	https://www2.soc.go.th/wp-content/uploads/slider-assets/images/sync-e9694010168562.jpg
+N	asalha	วันอาสาฬหบูชา
+N	chakri	วันจักรี
+N	chula	วันปิยมหาราช
+N	const	วันรัฐธรรมนูญ
+N	crown	วันฉัตรมงคล
+N	father	วันชาติและวันพ่อแห่งชาติ
+N	king	วันเฉลิมพระชนมพรรษาพระมหากษัตริย์
+N	lent	วันเข้าพรรษา
+N	makha	วันมาฆบูชา
+N	mother	วันแม่แห่งชาติ
+N	ny	วันขึ้นปีใหม่
+N	nye	วันสิ้นปี
+N	plough	วันพืชมงคล
+N	queen	วันเฉลิมพระชนมพรรษาพระราชินี
+N	rama	วันนวมินทรมหาราช
+N	royal	วันหยุดพิเศษพระราชพิธีถวายพระเพลิง
+N	song	วันสงกรานต์
+N	special	วันหยุดพิเศษ
+N	vesak	วันวิสาขบูชา
+D	2026-01-01	off	ny	-	THCab26
+D	2026-01-02	off	special	-	THCab26
+D	2026-03-03	off	makha	-	THCab26
+D	2026-04-06	off	chakri	-	THCab26
+D	2026-04-13	off	song	-	THCab26
+D	2026-04-14	off	song	-	THCab26
+D	2026-04-15	off	song	-	THCab26
+D	2026-05-04	off	crown	-	THCab26
+D	2026-05-13	off	plough	-	THCab26
+D	2026-05-31	off	vesak	-	THCab26
+D	2026-06-01	sub	vesak	2026-05-31	THCab26
+D	2026-06-03	off	queen	-	THCab26
+D	2026-07-28	off	king	-	THCab26
+D	2026-07-29	off	asalha	-	THCab26
+D	2026-07-30	off	lent	-	THCab26
+D	2026-08-12	off	mother	-	THCab26
+D	2026-10-13	off	rama	-	THCab26
+D	2026-10-23	off	chula	-	THCab26
+D	2026-12-05	off	father	-	THCab26
+D	2026-12-07	sub	father	2026-12-05	THCab26
+D	2026-12-10	off	const	-	THCab26
+D	2026-12-16	off	royal	-	THCab26
+D	2026-12-31	off	nye	-	THCab26

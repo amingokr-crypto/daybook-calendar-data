@@ -1,0 +1,42 @@
+DAY1	TH	2027	partial
+S	THGov	https://ratchakitcha.soc.go.th/documents/17082311.pdf
+S	THMoon27	https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/ThaiPDF/25690175.pdf
+S	THSub	https://www2.soc.go.th/faq/
+N	asalha	三寶佛節	三宝佛节	Asalha Puja	三宝節	삼보절	วันอาสาฬหบูชา
+N	chakri	卻克里王朝紀念日	却克里王朝纪念日	Chakri Day	チャクリー王朝記念日	짜끄리 왕조 기념일	วันจักรี
+N	chula	拉瑪五世紀念日	拉玛五世纪念日	Chulalongkorn Day	チュラロンコン大王記念日	쭐랄롱꼰 기념일	วันปิยมหาราช
+N	const	憲法日	宪法日	Constitution Day	憲法記念日	헌법의 날	วันรัฐธรรมนูญ
+N	crown	加冕紀念日	加冕纪念日	Coronation Day	戴冠記念日	대관식 기념일	วันฉัตรมงคล
+N	father	國慶日暨父親節	国庆日暨父亲节	National Day and Father’s Day	国家の日・父の日	국경일 및 아버지의 날	วันชาติและวันพ่อแห่งชาติ
+N	king	國王誕辰	国王诞辰	King’s Birthday	国王誕生日	국왕 탄신일	วันเฉลิมพระชนมพรรษาพระมหากษัตริย์
+N	lent	入夏節	入夏节	Buddhist Lent begins	入安居	입안거	วันเข้าพรรษา
+N	makha	萬佛節	万佛节	Makha Bucha	万仏節	만불절	วันมาฆบูชา
+N	mother	母親節	母亲节	Mother’s Day	母の日	어머니의 날	วันแม่แห่งชาติ
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	nye	跨年夜	跨年夜	New Year’s Eve	大晦日	연말	วันสิ้นปี
+N	queen	王后誕辰	王后诞辰	Queen’s Birthday	王妃誕生日	왕비 탄신일	วันเฉลิมพระชนมพรรษาพระราชินี
+N	rama	拉瑪九世紀念日	拉玛九世纪念日	King Bhumibol Memorial Day	ラーマ9世記念日	라마 9세 추모일	วันนวมินทรมหาราช
+N	song	宋干節	宋干节	Songkran	ソンクラーン	송끄란	วันสงกรานต์
+N	vesak	衛塞節	卫塞节	Vesak Day	ウェーサーカ祭	베삭절	วันวิสาขบูชา
+D	2027-01-01	off	ny	-	THGov
+D	2027-02-21	off	makha	-	THGov+THMoon27
+D	2027-02-22	sub	makha	2027-02-21	THGov+THMoon27+THSub
+D	2027-04-06	off	chakri	-	THGov
+D	2027-04-13	off	song	-	THGov
+D	2027-04-14	off	song	-	THGov
+D	2027-04-15	off	song	-	THGov
+D	2027-05-04	off	crown	-	THGov
+D	2027-05-20	off	vesak	-	THGov+THMoon27
+D	2027-06-03	off	queen	-	THGov
+D	2027-07-18	off	asalha	-	THGov+THMoon27
+D	2027-07-19	off	lent	-	THGov+THMoon27
+D	2027-07-20	sub	asalha	2027-07-18	THGov+THMoon27+THSub
+D	2027-07-28	off	king	-	THGov
+D	2027-08-12	off	mother	-	THGov
+D	2027-10-13	off	rama	-	THGov
+D	2027-10-23	off	chula	-	THGov
+D	2027-10-25	sub	chula	2027-10-23	THGov+THSub
+D	2027-12-05	off	father	-	THGov
+D	2027-12-06	sub	father	2027-12-05	THGov+THSub
+D	2027-12-10	off	const	-	THGov
+D	2027-12-31	off	nye	-	THGov

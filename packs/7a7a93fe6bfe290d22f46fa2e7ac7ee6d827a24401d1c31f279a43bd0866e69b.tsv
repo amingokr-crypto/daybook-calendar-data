@@ -1,0 +1,42 @@
+DAY1	KR	2027	listed
+S	KASI2027	https://astro.kasi.re.kr/kor/life/post/calendarData?year=2027
+S	MOIS	https://www.mois.go.kr/frt/sub/a06/b08/nationalHoliday_4/screen.do
+N	arbor	植樹日	植树日	Arbor Day	植樹の日	식목일	วันปลูกต้นไม้
+N	buddha	佛誕	佛诞	Buddha’s Birthday	仏誕節	부처님오신날	วันประสูติพระพุทธเจ้า
+N	children	兒童節	儿童节	Children’s Day	こどもの日	어린이날	วันเด็ก
+N	chu	秋夕	秋夕	Chuseok	秋夕	추석	วันชูซอก
+N	gae	開天節	开天节	National Foundation Day	開天節	개천절	วันสถาปนาชาติ
+N	hangul	韓文日	韩文日	Hangul Day	ハングルの日	한글날	วันฮันกึล
+N	honor	顯忠日	显忠日	Memorial Day	顕忠日	현충일	วันรำลึกวีรชน
+N	kconst	制憲節	制宪节	Constitution Day	制憲節	제헌절	วันรัฐธรรมนูญ
+N	labor	勞動節	劳动节	Labor Day	労働者の日	노동절	วันแรงงาน
+N	lib	光復節	光复节	Liberation Day	光復節	광복절	วันปลดปล่อย
+N	march	三一節	三一节	Independence Movement Day	三一節	삼일절	วันขบวนการเอกราช
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	seol	韓國春節	韩国春节	Seollal	ソルラル	설날	วันซอลลัล
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2027-01-01	off	ny	-	KASI2027
+D	2027-02-06	off	seol	-	KASI2027
+D	2027-02-07	off	seol	-	KASI2027
+D	2027-02-08	off	seol	-	KASI2027
+D	2027-02-09	sub	seol	2027-02-07	KASI2027
+D	2027-03-01	off	march	-	KASI2027
+D	2027-04-05	memo	arbor	-	MOIS
+D	2027-05-01	off	labor	-	KASI2027
+D	2027-05-03	sub	labor	2027-05-01	KASI2027
+D	2027-05-05	off	children	-	KASI2027
+D	2027-05-13	off	buddha	-	KASI2027
+D	2027-06-06	off	honor	-	KASI2027
+D	2027-07-17	off	kconst	-	KASI2027
+D	2027-07-19	sub	kconst	2027-07-17	KASI2027
+D	2027-08-15	off	lib	-	KASI2027
+D	2027-08-16	sub	lib	2027-08-15	KASI2027
+D	2027-09-14	off	chu	-	KASI2027
+D	2027-09-15	off	chu	-	KASI2027
+D	2027-09-16	off	chu	-	KASI2027
+D	2027-10-03	off	gae	-	KASI2027
+D	2027-10-04	sub	gae	2027-10-03	KASI2027
+D	2027-10-09	off	hangul	-	KASI2027
+D	2027-10-11	sub	hangul	2027-10-09	KASI2027
+D	2027-12-25	off	xmas	-	KASI2027
+D	2027-12-27	sub	xmas	2027-12-25	KASI2027
