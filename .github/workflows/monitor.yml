@@ -85,14 +85,14 @@ jobs:
           gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 200 --json number,title,author --jq '.[] | select(.author.login=="app/github-actions" or .author.login=="github-actions[bot]") | [.number,.title] | @tsv' > "$RUNNER_TEMP/owned"
           jq -r '.eventIssues // {} | keys[]' health.json > "$RUNNER_TEMP/events-open"
           while read -r key; do
-            [[ "$key" =~ ^(TW|JP|KR|TH|CN|US|HK|SG|VN|ID)-[0-9]{4}-[A-Za-z0-9_-]{1,64}$ ]]
+            [[ "$key" =~ ^(TW|JP|KR|TH|CN|US|HK|SG|VN|ID|EW|SCT|NIR|CA|AB|SK|NSW|QLD|WA)-[0-9]{4}-[A-Za-z0-9_-]{1,64}$ ]]
             title="Calendar verification pending - $key"
             if ! cut -f2 "$RUNNER_TEMP/owned" | grep -Fxq "$title"; then
               gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --assignee "$GITHUB_REPOSITORY_OWNER" --body "官方資料尚待核實，已保留可信內容。https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
             fi
           done < "$RUNNER_TEMP/events-open"
           while IFS=$'\t' read -r n title; do
-            [[ "$title" =~ ^Calendar\ verification\ pending\ -\ ((TW|JP|KR|TH|CN|US|HK|SG|VN|ID)-[0-9]{4})-([A-Za-z0-9_-]{1,64})$ ]] || continue
+            [[ "$title" =~ ^Calendar\ verification\ pending\ -\ ((TW|JP|KR|TH|CN|US|HK|SG|VN|ID|EW|SCT|NIR|CA|AB|SK|NSW|QLD|WA)-[0-9]{4})-([A-Za-z0-9_-]{1,64})$ ]] || continue
             label="${BASH_REMATCH[1]}"
             key="$label-${BASH_REMATCH[3]}"
             if ! grep -Fxq "$key" "$RUNNER_TEMP/events-open" && jq -e --arg area "$label" --arg key "$key" '.areas[$area].status=="confirmed" or ((.coveredGaps//[])|index($key)!=null)' health.json >/dev/null; then
