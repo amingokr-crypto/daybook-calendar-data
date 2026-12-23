@@ -1,0 +1,27 @@
+DAY1	QLD	2028	listed
+S	AU_QLD	https://www.qld.gov.au/recreation/travel/holidays/public
+N	anz	澳紐軍團日	澳纽军团日	Anzac Day	アンザックの日	앤잭 데이	วันแอนแซก
+N	aus	澳洲日	澳洲日	Australia Day	オーストラリアの日	호주의 날	วันชาติออสเตรเลีย
+N	boxing	聖誕節後假日	圣诞节后假日	Boxing Day	ボクシングデー	박싱 데이	วันบ็อกซิงเดย์
+N	early	平安夜 18–24 時	平安夜 18–24 时	Christmas Eve 18–24h	イブ 18–24時	성탄 전야 18–24시	คริสต์มาสอีฟ 18–24 น.
+N	easter	復活節	复活节	Easter Sunday	復活祭	부활절	วันอีสเตอร์
+N	good	耶穌受難節	耶稣受难节	Good Friday	聖金曜日	성금요일	วันศุกร์ประเสริฐ
+N	king	國王誕辰	国王诞辰	King’s Birthday	国王誕生日	국왕 탄신일	วันเฉลิมพระชนมพรรษาพระมหากษัตริย์
+N	labor	勞動節	劳动节	Labor Day	労働者の日	노동절	วันแรงงาน
+N	mon	復活節星期一	复活节星期一	Easter Monday	復活祭翌日	부활절 월요일	วันจันทร์อีสเตอร์
+N	ny	元旦	元旦	New Year’s Day	元日	신정	วันขึ้นปีใหม่
+N	sat	耶穌受難節翌日	耶稣受难节翌日	Day after Good Friday	聖土曜日	성토요일	วันเสาร์ศักดิ์สิทธิ์
+N	xmas	聖誕節	圣诞节	Christmas Day	クリスマス	성탄절	วันคริสต์มาส
+D	2028-01-01	off	ny	-	AU_QLD
+D	2028-01-03	sub	ny	2028-01-01	AU_QLD
+D	2028-01-26	off	aus	-	AU_QLD
+D	2028-04-14	off	good	-	AU_QLD
+D	2028-04-15	off	sat	-	AU_QLD
+D	2028-04-16	off	easter	-	AU_QLD
+D	2028-04-17	off	mon	-	AU_QLD
+D	2028-04-25	off	anz	-	AU_QLD
+D	2028-05-01	off	labor	-	AU_QLD
+D	2028-10-02	off	king	-	AU_QLD
+D	2028-12-24	part	early	-	AU_QLD
+D	2028-12-25	off	xmas	-	AU_QLD
+D	2028-12-26	off	boxing	-	AU_QLD

@@ -1,0 +1,20 @@
+DAY3	AB	2028	public
+S	AB	https://www.alberta.ca/alberta-general-holidays
+N	can	Canada Day
+N	family	Family Day
+N	good	Good Friday
+N	labor	Labor Day
+N	ny	New Year’s Day
+N	rem	Remembrance Day
+N	thank	Thanksgiving
+N	vic	Victoria Day
+N	xmas	Christmas Day
+D	2028-01-01	off	ny	-	AB
+D	2028-02-21	off	family	-	AB
+D	2028-04-14	off	good	-	AB
+D	2028-05-22	off	vic	-	AB
+D	2028-07-01	off	can	-	AB
+D	2028-09-04	off	labor	-	AB
+D	2028-10-09	off	thank	-	AB
+D	2028-11-11	off	rem	-	AB
+D	2028-12-25	off	xmas	-	AB
