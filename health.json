@@ -1009,12 +1009,12 @@
     "collectorCommit": "aaf73e8efdff1c8d8896dd3b1f7d84409d9ecc16",
     "db3": 1797985132,
     "event": "schedule",
-    "lastSuccessfulCheckAt": "2026-12-24T06:42:04+00:00",
+    "lastSuccessfulCheckAt": "2026-12-25T06:56:45+00:00",
     "revision": 20261223001852,
-    "runId": "51528781427",
+    "runId": "51743232016",
     "status": 1797985132,
-    "verifiedAt": "2026-12-24T06:42:25+00:00",
-    "workflowCommit": "492564bad22e5830995c01408065e7e49c6b3b77"
+    "verifiedAt": "2026-12-25T06:57:11+00:00",
+    "workflowCommit": "94229218cf12052d27c5c6f883d76a8c23aba7be"
   },
   "lastSuccessfulCheckAt": "2026-12-25T06:56:45+00:00",
   "overdue": [],
