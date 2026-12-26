@@ -1031,14 +1031,14 @@
   "lastScheduledCheck": {
     "attempt": "1",
     "collectorCommit": "aaf73e8efdff1c8d8896dd3b1f7d84409d9ecc16",
-    "db3": 1797985132,
+    "db3": 1798267043,
     "event": "schedule",
-    "lastSuccessfulCheckAt": "2026-12-25T06:56:45+00:00",
+    "lastSuccessfulCheckAt": "2026-12-26T06:39:04+00:00",
     "revision": 20261223001852,
-    "runId": "51743232016",
-    "status": 1797985132,
-    "verifiedAt": "2026-12-25T06:57:11+00:00",
-    "workflowCommit": "94229218cf12052d27c5c6f883d76a8c23aba7be"
+    "runId": "51910205413",
+    "status": 1798267043,
+    "verifiedAt": "2026-12-26T06:39:31+00:00",
+    "workflowCommit": "522d84c153835ac5b54b3429882a4ecfdf911130"
   },
   "lastSuccessfulCheckAt": "2026-12-26T06:39:04+00:00",
   "overdue": [],
