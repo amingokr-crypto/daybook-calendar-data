@@ -1,0 +1,26 @@
+DAY3	WA	2029	public
+S	AU_WA	https://www.wa.gov.au/service/employment/workplace-arrangements/public-holidays-western-australia
+N	anz	Anzac Day
+N	aus	Australia Day
+N	boxing	Boxing Day
+N	easter	Easter Sunday
+N	good	Good Friday
+N	king	King’s Birthday
+N	labor	Labor Day
+N	mon	Easter Monday
+N	ny	New Year’s Day
+N	sat	Day after Good Friday
+N	wa	Western Australia Day
+N	xmas	Christmas Day
+D	2029-01-01	off	ny	-	AU_WA
+D	2029-01-26	off	aus	-	AU_WA
+D	2029-03-19	off	labor	-	AU_WA
+D	2029-03-30	off	good	-	AU_WA
+D	2029-03-31	off	sat	-	AU_WA
+D	2029-04-01	off	easter	-	AU_WA
+D	2029-04-02	off	mon	-	AU_WA
+D	2029-04-25	off	anz	-	AU_WA
+D	2029-06-11	off	king	-	AU_WA
+D	2029-11-12	off	wa	-	AU_WA
+D	2029-12-25	off	xmas	-	AU_WA
+D	2029-12-26	off	boxing	-	AU_WA
