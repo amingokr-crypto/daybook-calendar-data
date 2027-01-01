@@ -1,0 +1,20 @@
+DAY3	SCT	2029	public
+S	GB	https://www.gov.uk/bank-holidays.json
+N	andrew	St Andrew’s Day
+N	boxing	Boxing Day
+N	good	Good Friday
+N	jan	2 January
+N	may	Early May bank holiday
+N	ny	New Year’s Day
+N	spr	Spring bank holiday
+N	sum	Summer bank holiday
+N	xmas	Christmas Day
+D	2029-01-01	off	ny	-	GB
+D	2029-01-02	off	jan	-	GB
+D	2029-03-30	off	good	-	GB
+D	2029-05-07	off	may	-	GB
+D	2029-05-28	off	spr	-	GB
+D	2029-08-06	off	sum	-	GB
+D	2029-11-30	off	andrew	-	GB
+D	2029-12-25	off	xmas	-	GB
+D	2029-12-26	off	boxing	-	GB

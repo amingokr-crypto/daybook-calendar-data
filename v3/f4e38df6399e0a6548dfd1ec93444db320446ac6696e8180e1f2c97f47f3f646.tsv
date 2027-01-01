@@ -1,0 +1,22 @@
+DAY3	NIR	2029	public
+S	GB	https://www.gov.uk/bank-holidays.json
+N	boxing	Boxing Day
+N	boyne	Battle of the Boyne
+N	good	Good Friday
+N	may	Early May bank holiday
+N	mon	Easter Monday
+N	ny	New Year’s Day
+N	patrick	St Patrick’s Day
+N	spr	Spring bank holiday
+N	sum	Summer bank holiday
+N	xmas	Christmas Day
+D	2029-01-01	off	ny	-	GB
+D	2029-03-19	sub	patrick	2029-03-17	GB
+D	2029-03-30	off	good	-	GB
+D	2029-04-02	off	mon	-	GB
+D	2029-05-07	off	may	-	GB
+D	2029-05-28	off	spr	-	GB
+D	2029-07-12	off	boyne	-	GB
+D	2029-08-27	off	sum	-	GB
+D	2029-12-25	off	xmas	-	GB
+D	2029-12-26	off	boxing	-	GB
