@@ -1007,14 +1007,14 @@
   "lastScheduledCheck": {
     "attempt": "1",
     "collectorCommit": "aaf73e8efdff1c8d8896dd3b1f7d84409d9ecc16",
-    "db3": 1798442508,
+    "db3": 1798789043,
     "event": "schedule",
-    "lastSuccessfulCheckAt": "2026-12-31T07:18:22+00:00",
-    "revision": 20261223001852,
-    "runId": "52922232573",
-    "status": 1798442508,
-    "verifiedAt": "2026-12-31T07:18:44+00:00",
-    "workflowCommit": "cc7417143fe1a97cb668ea4abf75b0b00f76e32e"
+    "lastSuccessfulCheckAt": "2027-01-01T07:40:10+00:00",
+    "revision": 20270101073723,
+    "runId": "53107888427",
+    "status": 1798789043,
+    "verifiedAt": "2027-01-01T07:40:35+00:00",
+    "workflowCommit": "41466964bab7db7beca92401eb53d0fc1bc09f23"
   },
   "lastSuccessfulCheckAt": "2027-01-01T07:40:10+00:00",
   "overdue": [],
