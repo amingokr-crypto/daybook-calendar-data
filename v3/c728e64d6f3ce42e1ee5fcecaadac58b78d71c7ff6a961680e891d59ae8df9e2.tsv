@@ -1,0 +1,23 @@
+DAY3	CA	2028	public
+S	CALaw	https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/L-2.xml
+S	CAStat	https://www.statcan.gc.ca/o1/en/the-daily/upcoming-releases
+N	boxing	Boxing Day
+N	can	Canada Day
+N	good	Good Friday
+N	labor	Labor Day
+N	ny	New Year’s Day
+N	rem	Remembrance Day
+N	thank	Thanksgiving
+N	truth	National Day for Truth and Reconciliation
+N	vic	Victoria Day
+N	xmas	Christmas Day
+D	2028-01-01	off	ny	-	CALaw+CAStat
+D	2028-04-14	off	good	-	CALaw+CAStat
+D	2028-05-22	off	vic	-	CALaw+CAStat
+D	2028-07-01	off	can	-	CALaw+CAStat
+D	2028-09-04	off	labor	-	CALaw+CAStat
+D	2028-09-30	off	truth	-	CALaw+CAStat
+D	2028-10-09	off	thank	-	CALaw+CAStat
+D	2028-11-11	off	rem	-	CALaw+CAStat
+D	2028-12-25	off	xmas	-	CALaw+CAStat
+D	2028-12-26	off	boxing	-	CALaw+CAStat
